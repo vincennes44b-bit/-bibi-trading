@@ -10,7 +10,7 @@
   "peak": 9.0,
   "halted": false,
   "last_signal_candle": 499439,
-  "last_cycle": "2026-12-22T23:16:31.285748+00:00",
+  "last_cycle": "2026-12-22T23:49:08.722803+00:00",
   "trades": [
     {
       "side": "BUY_PAPER",
@@ -21,7 +21,7 @@
     }
   ],
   "summary": {
-    "paper_equity_eur": 8.984702,
+    "paper_equity_eur": 8.955638,
     "cash_eur": 4.50001,
     "universe_pairs": 402,
     "quoted_pairs": 395,
@@ -33,46 +33,7 @@
       "DOGE/EUR",
       "ADA/EUR"
     ],
-    "last_forecasts": {
-      "BTC/EUR": {
-        "eligible": false,
-        "validation_trades": 34,
-        "validation_mean_net": -0.003092362547667343
-      },
-      "ETH/EUR": {
-        "eligible": true,
-        "prediction": 0.008259282545268497,
-        "validation_trades": 23,
-        "validation_mean_net": 0.0014821871771471809,
-        "estimated_cost": 0.003357184561384215
-      },
-      "SOL/EUR": {
-        "eligible": false,
-        "validation_trades": 13,
-        "validation_mean_net": -0.0011072829524147614
-      },
-      "XRP/EUR": {
-        "eligible": false,
-        "prediction": -0.021865900217700494,
-        "validation_trades": 18,
-        "validation_mean_net": 0.0009251345925717106,
-        "estimated_cost": 0.003546597430992014
-      },
-      "DOGE/EUR": {
-        "eligible": false,
-        "prediction": -0.025065299405883028,
-        "validation_trades": 17,
-        "validation_mean_net": 0.01451571448031335,
-        "estimated_cost": 0.0040422094841063355
-      },
-      "ADA/EUR": {
-        "eligible": false,
-        "prediction": -0.024858455469931144,
-        "validation_trades": 6,
-        "validation_mean_net": 0.002790874087939578,
-        "estimated_cost": 0.003733885106209425
-      }
-    },
+    "last_forecasts": {},
     "engine": "FreqAI LightGBMRegressor.fit",
     "position": {
       "symbol": "ETH/EUR",
