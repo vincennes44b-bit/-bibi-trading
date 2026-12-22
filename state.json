@@ -1,15 +1,28 @@
 {
   "mode": "PAPER_ONLY",
-  "cash": 9.0,
-  "position": null,
+  "cash": 4.500010426192272,
+  "position": {
+    "symbol": "ETH/EUR",
+    "qty": 0.0030867,
+    "paid": 4.499989573807728,
+    "opened": 1797981391285
+  },
   "peak": 9.0,
   "halted": false,
-  "last_signal_candle": 499438,
-  "last_cycle": "2026-12-22T22:23:56.754724+00:00",
-  "trades": [],
+  "last_signal_candle": 499439,
+  "last_cycle": "2026-12-22T23:16:31.285748+00:00",
+  "trades": [
+    {
+      "side": "BUY_PAPER",
+      "symbol": "ETH/EUR",
+      "utc_ms": 1797981391285,
+      "qty": 0.0030867,
+      "cost": 4.499989573807728
+    }
+  ],
   "summary": {
-    "paper_equity_eur": 9.0,
-    "cash_eur": 9.0,
+    "paper_equity_eur": 8.984702,
+    "cash_eur": 4.50001,
     "universe_pairs": 402,
     "quoted_pairs": 395,
     "eligible_for_training": [
@@ -23,43 +36,50 @@
     "last_forecasts": {
       "BTC/EUR": {
         "eligible": false,
-        "validation_trades": 35,
-        "validation_mean_net": -0.004184101707906996
+        "validation_trades": 34,
+        "validation_mean_net": -0.003092362547667343
       },
       "ETH/EUR": {
-        "eligible": false,
-        "validation_trades": 28,
-        "validation_mean_net": -0.0013233312166845601
+        "eligible": true,
+        "prediction": 0.008259282545268497,
+        "validation_trades": 23,
+        "validation_mean_net": 0.0014821871771471809,
+        "estimated_cost": 0.003357184561384215
       },
       "SOL/EUR": {
         "eligible": false,
-        "prediction": -0.01769217694845588,
         "validation_trades": 13,
-        "validation_mean_net": 0.00017683720511131682,
-        "estimated_cost": 0.004015324516645378
+        "validation_mean_net": -0.0011072829524147614
       },
       "XRP/EUR": {
         "eligible": false,
-        "prediction": -0.01998506470837357,
-        "validation_trades": 16,
-        "validation_mean_net": 0.0011463061549383362,
-        "estimated_cost": 0.003940038944470602
+        "prediction": -0.021865900217700494,
+        "validation_trades": 18,
+        "validation_mean_net": 0.0009251345925717106,
+        "estimated_cost": 0.003546597430992014
       },
       "DOGE/EUR": {
         "eligible": false,
-        "prediction": -0.029827585791122966,
-        "validation_trades": 13,
-        "validation_mean_net": 0.011180239945364299,
-        "estimated_cost": 0.004636326447126277
+        "prediction": -0.025065299405883028,
+        "validation_trades": 17,
+        "validation_mean_net": 0.01451571448031335,
+        "estimated_cost": 0.0040422094841063355
       },
       "ADA/EUR": {
         "eligible": false,
-        "validation_trades": 2,
-        "validation_mean_net": -0.00673267760704278
+        "prediction": -0.024858455469931144,
+        "validation_trades": 6,
+        "validation_mean_net": 0.002790874087939578,
+        "estimated_cost": 0.003733885106209425
       }
     },
     "engine": "FreqAI LightGBMRegressor.fit",
-    "position": null,
+    "position": {
+      "symbol": "ETH/EUR",
+      "qty": 0.0030867,
+      "paid": 4.499989573807728,
+      "opened": 1797981391285
+    },
     "halted": false
   }
 }
