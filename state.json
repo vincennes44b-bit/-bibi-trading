@@ -4,8 +4,8 @@
   "position": null,
   "peak": 9.0,
   "halted": false,
-  "last_signal_candle": 499437,
-  "last_cycle": "2026-12-22T21:46:52.802354+00:00",
+  "last_signal_candle": 499438,
+  "last_cycle": "2026-12-22T22:23:56.754724+00:00",
   "trades": [],
   "summary": {
     "paper_equity_eur": 9.0,
@@ -23,39 +23,39 @@
     "last_forecasts": {
       "BTC/EUR": {
         "eligible": false,
-        "validation_trades": 39,
-        "validation_mean_net": -0.0025897752478009073
+        "validation_trades": 35,
+        "validation_mean_net": -0.004184101707906996
       },
       "ETH/EUR": {
         "eligible": false,
-        "prediction": 0.007051031635841885,
-        "validation_trades": 26,
-        "validation_mean_net": 0.003173412974844561,
-        "estimated_cost": 0.003201132584519008
+        "validation_trades": 28,
+        "validation_mean_net": -0.0013233312166845601
       },
       "SOL/EUR": {
         "eligible": false,
-        "validation_trades": 16,
-        "validation_mean_net": -0.0013174145082147197
+        "prediction": -0.01769217694845588,
+        "validation_trades": 13,
+        "validation_mean_net": 0.00017683720511131682,
+        "estimated_cost": 0.004015324516645378
       },
       "XRP/EUR": {
         "eligible": false,
-        "prediction": -0.008973134002354324,
-        "validation_trades": 19,
-        "validation_mean_net": 0.001698402314661152,
-        "estimated_cost": 0.0031372966293678863
+        "prediction": -0.01998506470837357,
+        "validation_trades": 16,
+        "validation_mean_net": 0.0011463061549383362,
+        "estimated_cost": 0.003940038944470602
       },
       "DOGE/EUR": {
         "eligible": false,
-        "prediction": -0.028971581425337928,
-        "validation_trades": 19,
-        "validation_mean_net": 0.003799034100656666,
-        "estimated_cost": 0.0036309811757281587
+        "prediction": -0.029827585791122966,
+        "validation_trades": 13,
+        "validation_mean_net": 0.011180239945364299,
+        "estimated_cost": 0.004636326447126277
       },
       "ADA/EUR": {
         "eligible": false,
-        "validation_trades": 3,
-        "validation_mean_net": -0.002858089937898934
+        "validation_trades": 2,
+        "validation_mean_net": -0.00673267760704278
       }
     },
     "engine": "FreqAI LightGBMRegressor.fit",
