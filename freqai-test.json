@@ -1,0 +1,54 @@
+{
+  "mode": "freqai",
+  "forecasts": {
+    "AAVE/EUR": {
+      "eligible": false,
+      "validation_trades": 20,
+      "validation_mean_net": -0.005277486002928521
+    },
+    "ADA/EUR": {
+      "eligible": false,
+      "validation_trades": 11,
+      "validation_mean_net": -0.001441707305863552
+    },
+    "ATOM/EUR": {
+      "eligible": false,
+      "validation_trades": 4,
+      "validation_mean_net": -0.00385383108594065
+    },
+    "BNB/EUR": {
+      "eligible": false,
+      "validation_trades": 36,
+      "validation_mean_net": -0.007114122497605747
+    },
+    "BTC/EUR": {
+      "eligible": false,
+      "prediction": -0.005956606559524428,
+      "validation_trades": 23,
+      "validation_mean_net": 0.0007890168704552019,
+      "estimated_cost": 0.00411175
+    },
+    "ETH/EUR": {
+      "eligible": false,
+      "validation_trades": 20,
+      "validation_mean_net": -0.012495735173558193
+    },
+    "SOL/EUR": {
+      "eligible": false,
+      "prediction": 0.0004184645482816334,
+      "validation_trades": 12,
+      "validation_mean_net": 0.0018611003555414904,
+      "estimated_cost": 0.0041907
+    },
+    "SUI/EUR": {
+      "eligible": false,
+      "validation_trades": 18,
+      "validation_mean_net": -0.002273625344229701
+    },
+    "XRP/EUR": {
+      "eligible": false,
+      "validation_trades": 18,
+      "validation_mean_net": -0.0007978812515448599
+    }
+  }
+}

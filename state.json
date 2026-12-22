@@ -1,0 +1,61 @@
+{
+  "mode": "PAPER_ONLY",
+  "cash": 9.0,
+  "position": null,
+  "peak": 9.0,
+  "halted": false,
+  "last_signal_candle": 499432,
+  "last_cycle": "2026-12-22T16:57:23.515392+00:00",
+  "trades": [],
+  "summary": {
+    "paper_equity_eur": 9.0,
+    "cash_eur": 9.0,
+    "universe_pairs": 402,
+    "quoted_pairs": 395,
+    "eligible_for_training": [
+      "BTC/EUR",
+      "ETH/EUR",
+      "SOL/EUR",
+      "XRP/EUR",
+      "DOGE/EUR",
+      "ADA/EUR"
+    ],
+    "last_forecasts": {
+      "BTC/EUR": {
+        "eligible": false,
+        "validation_trades": 35,
+        "validation_mean_net": -0.0038602134925941126
+      },
+      "ETH/EUR": {
+        "eligible": false,
+        "validation_trades": 20,
+        "validation_mean_net": -0.005928852826818796
+      },
+      "SOL/EUR": {
+        "eligible": false,
+        "validation_trades": 15,
+        "validation_mean_net": -0.0019566920866941374
+      },
+      "XRP/EUR": {
+        "eligible": false,
+        "validation_trades": 16,
+        "validation_mean_net": -0.000927173030944437
+      },
+      "DOGE/EUR": {
+        "eligible": false,
+        "validation_trades": 10,
+        "validation_mean_net": -0.0011970361328460413
+      },
+      "ADA/EUR": {
+        "eligible": false,
+        "prediction": -0.019522538783737414,
+        "validation_trades": 5,
+        "validation_mean_net": 0.007960138582857716,
+        "estimated_cost": 0.003782098631327454
+      }
+    },
+    "engine": "FreqAI LightGBMRegressor.fit",
+    "position": null,
+    "halted": false
+  }
+}
