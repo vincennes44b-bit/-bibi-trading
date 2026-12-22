@@ -5,7 +5,7 @@
   "peak": 9.0,
   "halted": false,
   "last_signal_candle": 499436,
-  "last_cycle": "2026-12-22T20:28:54.027161+00:00",
+  "last_cycle": "2026-12-22T20:53:21.225885+00:00",
   "trades": [],
   "summary": {
     "paper_equity_eur": 9.0,
@@ -20,38 +20,7 @@
       "DOGE/EUR",
       "ADA/EUR"
     ],
-    "last_forecasts": {
-      "BTC/EUR": {
-        "eligible": false,
-        "validation_trades": 39,
-        "validation_mean_net": -0.0028972556967147116
-      },
-      "ETH/EUR": {
-        "eligible": false,
-        "validation_trades": 32,
-        "validation_mean_net": -0.0032367955431458774
-      },
-      "SOL/EUR": {
-        "eligible": false,
-        "validation_trades": 15,
-        "validation_mean_net": -0.0025879317759250706
-      },
-      "XRP/EUR": {
-        "eligible": false,
-        "validation_trades": 14,
-        "validation_mean_net": -0.00045735961747451733
-      },
-      "DOGE/EUR": {
-        "eligible": false,
-        "validation_trades": 13,
-        "validation_mean_net": -0.0009740896080217636
-      },
-      "ADA/EUR": {
-        "eligible": false,
-        "validation_trades": 1,
-        "validation_mean_net": -0.0037738315188134072
-      }
-    },
+    "last_forecasts": {},
     "engine": "FreqAI LightGBMRegressor.fit",
     "position": null,
     "halted": false
