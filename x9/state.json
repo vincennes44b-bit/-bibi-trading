@@ -3,20 +3,19 @@
   "positions": {},
   "seen": {},
   "events": [],
-  "cycles": 2,
+  "cycles": 3,
   "trades": 0,
   "fees": 0,
   "status": "Relevé effectué",
-  "last": "2026-12-23 22:36:17 UTC",
+  "last": "2026-12-23 23:14:58 UTC",
+  "checks": {
+    "tokens observés": 81,
+    "signaux": 0
+  },
   "market": {
     "eurusd": 1.0678,
-    "sol_eur": 55.30146094774302,
-    "fee_eur": 0.0011060292189548602,
-    "slot": 485167362
-  },
-  "checks": {
-    "tokens observés": 80,
-    "signaux": 1,
-    "alerte RugCheck": 1
+    "sol_eur": 55.334051320472,
+    "fee_eur": 0.0011122144315414873,
+    "slot": 485178115
   }
 }
