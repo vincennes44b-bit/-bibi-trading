@@ -1,6 +1,6 @@
 # Bibi V2 · 6 portefeuilles fictifs
 
-**23/12/2026 à 15h31 · Paris**   /   Cycle 15   /   Départ le 23/12 à 01h12
+**23/12/2026 à 16h29 · Paris**   /   Cycle 16   /   Départ le 23/12 à 01h12
 
 ![Valeur totale et évolution des six stratégies](performance.svg)
 
@@ -13,14 +13,14 @@
 | **Original** | 8,8676 € | -0,1324 € | Euros |
 | **Momentum** | 8,9321 € | -0,0679 € | Euros |
 | **Rebond** | 9,0000 € | +0,0000 € | Euros |
-| **Flow** | 8,9323 € | -0,0677 € | PEPE |
+| **Flow** | 8,9360 € | -0,0640 € | PEPE |
 | **Fusion** | 9,0000 € | +0,0000 € | Euros |
-| **Bitcoin** | 8,7579 € | -0,2421 € | BTC |
+| **Bitcoin** | 8,7236 € | -0,2764 € | BTC |
 
 ## Décisions du dernier cycle
 
-- **Original** · Vente · Seuil de perte
-- **Momentum** · Vente · Durée de 6 h
+- **Original** · Attente · Aucun signal confirmé
+- **Momentum** · Attente · Aucun signal confirmé
 - **Rebond** · Attente · Aucun signal confirmé
 - **Flow** · Conservation · Seuils de sortie non atteints
 - **Fusion** · Attente · Aucun signal confirmé
@@ -30,27 +30,27 @@
 
 | Stratégie | Rendement | Écart BTC¹ | Repli max. | Ventes |
 |:---|---:|---:|---:|---:|
-| Original | -1,47 % | +1,22 | 1,47 % | 1 |
-| Momentum | -0,75 % | +1,94 | 0,75 % | 1 |
-| Rebond | +0,00 % | +2,69 | 0,00 % | 0 |
-| Flow | -0,75 % | +1,94 | 0,75 % | 0 |
-| Fusion | +0,00 % | +2,69 | 0,00 % | 0 |
-| Bitcoin | -2,69 % | — | 2,69 % | 0 |
+| Original | -1,47 % | +1,60 | 1,47 % | 1 |
+| Momentum | -0,75 % | +2,32 | 0,75 % | 1 |
+| Rebond | +0,00 % | +3,07 | 0,00 % | 0 |
+| Flow | -0,71 % | +2,36 | 0,75 % | 0 |
+| Fusion | +0,00 % | +3,07 | 0,00 % | 0 |
+| Bitcoin | -3,07 % | — | 3,07 % | 0 |
 
 ¹ Écart de rendement en points de pourcentage. Le repli maximal mesure la plus forte baisse depuis un sommet observé. Les courbes identiques se superposent.
 
 ## Signaux
 
-395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 22,8 s
+395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 23,0 s
 
 | Paire | Prévision 6 h² | Carnet³ | Achats³ | Signaux |
 |:---|---:|---:|---:|:---|
-| BTC/EUR | — | 49,9 % | 40,1 % | — |
-| ETH/EUR | +0,60 % | 8,4 % | 28,8 % | — |
-| SOL/EUR | -1,11 % | 50,0 % | 52,5 % | — |
-| XRP/EUR | +0,38 % | 39,0 % | 84,0 % | — |
-| PEPE/EUR | -0,67 % | 49,8 % | 21,7 % | — |
-| ADA/EUR | +0,06 % | 36,7 % | 100,0 % | — |
+| BTC/EUR | — | 68,4 % | 15,4 % | — |
+| ETH/EUR | +0,53 % | 64,4 % | 80,0 % | Flow |
+| SOL/EUR | — | 30,6 % | 85,9 % | — |
+| XRP/EUR | +0,55 % | 36,0 % | 95,6 % | — |
+| PEPE/EUR | -0,93 % | 55,5 % | 53,8 % | — |
+| ADA/EUR | +0,09 % | 49,9 % | 6,7 % | — |
 
 ² Prévision brute du modèle après validation historique. Un tiret indique une prévision indisponible ou filtrée.
 
