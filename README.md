@@ -1,28 +1,41 @@
-# Bibi — FreqAI + Revolut X, 9 € fictifs
+# Bibi V2 · six portefeuilles fictifs
 
-Robot de recherche et de simulation uniquement. Aucun identifiant Revolut, aucune clé, aucune connexion à un portefeuille réel, aucun appel ChatGPT/OpenAI et aucune fonction d'ordre. Code publié pour validation indépendante. Les données de marché publiques et le portefeuille fictif sont enregistrés dans state.json.
+**[Ouvrir le tableau de bord](DASHBOARD.md)** · [Vérifier le dernier passage](https://github.com/vincennes44b-bit/-bibi-trading/actions/workflows/paper.yml)
 
-## Fonctionnement
+Six simulations indépendantes de 9 € démarrent au même relevé, soit 54 € fictifs au total. Aucune clé Revolut, aucun portefeuille réel, aucun ordre et aucun appel payant à une IA. Ce dépôt et les résultats sont publics.
 
-- L'API publique Revolut X (région EEA) fournit la configuration des paires et leurs cotations en une requête chacune. Toutes les paires renvoyées sont examinées. La simulation utilise seulement les paires EUR actives, hors stablecoins, avec volume ≥ 10 000 € et spread ≤ 0,30 %. Les six plus liquides sont retenues pour la modélisation.
-- Le robot interroge 40 jours de bougies horaires clôturées, au maximum 960 par requête (l'API publique limite l'historique à 1 000).
-- Le modèle est le véritable module FreqAI LightGBMRegressor.fit issu de Freqtrade 2026.11. Il est appelé via un adaptateur autonome de l'interface d'entraînement. Le moteur de portefeuille et les fonctionnalités sont indépendants du bot complet de Freqtrade pour éviter sa dépendance à un exchange CCXT non pris en charge.
-- L'objectif de régression est le rendement à six heures. Un découpage chronologique, avec embargo de six heures, écarte les fuites de cible. Achat fictif uniquement si la validation est positive après coûts, cinq signaux de validation au minimum, et prévision supérieure aux coûts estimés avec une marge de 0,40 %. Les observations de validation à horizon glissant peuvent être corrélées. Ce filtre n'est pas une preuve de rentabilité.
-- Frais hypothétiques de 0,10 % par côté, glissement de prix hypothétique de 0,05 % par côté, achat à l'ask et vente au bid. Capital initial 9 €, une seule position limitée à 50 % des liquidités, stop de position -2,5 %, prise de profits +4 %, sortie à 24 h, arrêt des entrées en cas de perte maximale de 5 % depuis un plus-haut du portefeuille. Des écarts de prix peuvent dépasser les seuils.
-- Entraînement au plus une fois par nouvelle bougie horaire lorsque le portefeuille est liquide. Les sorties sont contrôlées également à chaque cycle. Les signaux et résultats sont purement indicatifs.
+## Stratégies
 
-## Installation et mise en service
+| Portefeuille | Règle d’entrée |
+|---|---|
+| Original | Logique de sélection V1, relancée à 9 €. FreqAI LightGBM prédit le rendement à six heures. Validation positive après coûts sur au moins cinq signaux, puis prévision supérieure aux coûts estimés d’au moins 0,40 point. |
+| Momentum | Hausse d’au moins 0,8 % sur trois heures, progressions à une et douze heures, volume au moins 1,2 fois sa moyenne précédente sur 24 heures. |
+| Rebond | Baisse de plus de 1 % sur douze heures, RSI précédent sur quatorze rendements inférieur à 33, reprise horaire d’au moins 0,2 %, volume au moins égal à 70 % de la moyenne. |
+| Flow | Au moins 60 % du montant affiché côté acheteur sur les dix premiers niveaux par côté et 58 % des montants de transactions marqués buy. Au moins cinq transactions dans la fenêtre de 30 minutes, échantillon limité à 100. |
+| Fusion | Au moins deux des quatre signaux précédents sur la même paire et volatilité horaire sur 24 h au plus égale à 3,5 %. Priorité au nombre de confirmations, puis à la somme des scores plafonnés. |
+| Bitcoin | Achat unique du montant maximal possible en BTC/EUR à l’ouverture, conservation sans stop. |
 
-Sur un ordinateur avec Python 3.12 :
+Momentum et Rebond excluent les volatilités horaires dépassant 5 %. Les signaux peuvent être corrélés. Les seuils restent expérimentaux. La référence Bitcoin est exposée à presque 100 %, les autres stratégies à 50 % au plus à l’entrée. Leurs rendements ne sont donc pas corrigés des écarts de risque.
+
+## Calcul et suivi
+
+Le moteur interroge les données publiques Revolut X pour la région EEA. Il retient les six paires EUR actives les plus liquides après filtrage des stablecoins, volumes sur 24 h sous 10 000 €, écarts acheteur-vendeur au-dessus de 0,30 % et minimums incompatibles. Les six stratégies sont évaluées en parallèle sur les mêmes cotations finales. Le carnet et les transactions sont des observations ponctuelles, sans identification des opérateurs. Une donnée absente ne vaut jamais confirmation.
+
+Original utilise le module LightGBMRegressor.fit de FreqAI avec un adaptateur local. Le modèle est calculé par paire sur un maximum de 960 bougies horaires clôturées. La validation réserve les 20 % les plus récents, séparés de l'entraînement par six heures. Les fenêtres de validation se chevauchent. Un résultat historique favorable ne garantit aucun bénéfice.
+
+Une seule position par portefeuille. Achats au prix vendeur et valorisations au prix acheteur, avec 0,10 % de frais et 0,05 % de glissement hypothétiques dans chaque sens. Hors référence, vente au premier relevé constatant −2,5 % ou +4 % sur la position, ou après 6 h (24 h pour Original). Une baisse de 5 % depuis le sommet du portefeuille suspend les nouvelles entrées et ferme la position au relevé disponible. Les seuils peuvent être dépassés entre deux relevés. Un cours manquant laisse la dernière estimation visible comme périmée. La réduction de risque reste propre à chaque portefeuille.
+
+GitHub Actions lance les tests puis un cycle à 17 et 47 minutes de chaque heure, sur une machine Linux standard du dépôt public. L’horaire est indicatif, des retards ou des omissions sont possibles. Les changements du code déclenchent également le cycle. Les publications de résultats ne le relancent pas. En cas d’échec avant publication, le dernier état validé reste accessible. Vérifier la date du tableau et [les exécutions](https://github.com/vincennes44b-bit/-bibi-trading/actions/workflows/paper.yml). Pour arrêter, désactiver le workflow Bibi paper trading.
+
+Le fichier [state.json](state.json) contient l’archive figée de V1 dans archive_v1, les six journaux, les indicateurs et les 1 500 derniers relevés au maximum. L’historique Git permet de consulter les versions plus anciennes. Les gains sont estimés nets, latents compris. Les premiers relevés ne permettent pas de conclure à la rentabilité.
+
+## Vérification locale
+
+Avec Python 3.12 depuis ce dépôt, utiliser un état de test dans un répertoire séparé.
 
     python -m pip install -r requirements.txt
-    python -m unittest -v test_bibi.py
-    python bibi.py
+    python -m unittest -v
+    mkdir -p essai
+    python bibi.py --state essai/state.json
 
-Le fichier .github/workflows/paper.yml configure une exécution toutes les 30 minutes (17 et 47 de chaque heure en UTC) sur les runners standard GitHub Actions, puis enregistre le solde fictif. Sur un nouveau dépôt GitHub public, activer Actions, autoriser la mise à jour des fichiers par le workflow avec le jeton automatique du dépôt si nécessaire, et déclencher la première exécution manuelle. Lire le résultat dans Actions et state.json. Ne jamais ajouter de secret Revolut, de clé API ou de solde réel.
-
-Le service GitHub Actions standard est gratuit pour les dépôts publics, sous réserve de ses règles et quotas. Le calendrier s'exécute jour et nuit mais sans garantie d'heure exacte ou de disponibilité continue; les tâches peuvent être retardées ou ignorées. Aucune exécution ChatGPT planifiée. Désactiver le workflow pour arrêter la simulation.
-
-## Vérification
-
-Les résultats du premier test historique FreqAI se trouvent dans freqai-test.json et ceux du test avec un moteur local de substitution uniquement dans offline-test.json. Ce dernier ne peut être utilisé pour une exécution planifiée. Le premier cycle prospectif est enregistré dans state.json. Les stratégies sont expérimentales et aucune performance future n'est garantie.
+Les tests hors réseau couvrent le portefeuille, le calcul des signaux, l’archivage, le rapport, les données manquantes et une série synthétique de 48 cycles. Les fichiers de test historiques de V1 ne mesurent pas la performance de V2. Ne jamais déposer de clés dans ce dépôt public.

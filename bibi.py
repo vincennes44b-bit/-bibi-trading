@@ -32,9 +32,11 @@ def timestamp(value):
 def get_public(path, **params):
     """GET-only allowlist; never accepts credentials or writes."""
     global last_request
-    if not (path in ("tickers","configuration/pairs") or re.fullmatch(r"candles/[A-Z0-9]+-[A-Z0-9]+",path)):
+    book = re.fullmatch(r"order-book/[A-Z0-9]+-[A-Z0-9]+",path)
+    if not (book or path in ("tickers","configuration/pairs","trades/all") or re.fullmatch(r"candles/[A-Z0-9]+-[A-Z0-9]+",path)):
         raise ValueError("Public path not allowed")
-    url=BASE+path+"?"+urlencode({"region":"EEA",**params})
+    base=BASE.replace("/1.0/","/2.0/") if book else BASE
+    url=base+path+"?"+urlencode({"region":"EEA",**params})
     for attempt in range(3):
         time.sleep(max(0,1.1-(time.monotonic()-last_request)))
         last_request=time.monotonic()
@@ -269,4 +271,6 @@ if __name__=="__main__":
     args=cli.parse_args()
     if args.offline_data: offline(args.offline_data,args.engine)
     elif args.engine!="freqai": cli.error("Offline surrogate prohibited for scheduled execution")
-    else: run_live(args.state)
+    else:
+        from arena import run
+        run(args.state)
