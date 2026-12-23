@@ -1,0 +1,86 @@
+{
+  "xai-sdk-python": {
+    "repo": "xai-org/xai-sdk-python",
+    "path": "src/xai_sdk/chat.py",
+    "commit": "884ba42c74408c37eddcc8092e0299dbd8dd38ac",
+    "sha256": "ad19b6d49fa090f851c6f133ad6ec1ef5d48f83fe5ec2f1c9a12a07b4e3aa155",
+    "symbol": "ROLE_USER"
+  },
+  "solana-agent-kit": {
+    "repo": "sendaifun/solana-agent-kit",
+    "path": "packages/plugin-token/src/dexscreener/tools/get_token_data.ts",
+    "commit": "1254fe550872ee48d42f168fc8ca854c87ab6eff",
+    "sha256": "05c1e1cb941982f0d04fe9591e8a5afd452c90c454335d67e572f5b9c019539b",
+    "symbol": "https://api.dexscreener.com/latest/dex/search?q="
+  },
+  "pumpdotfun-sdk": {
+    "repo": "rckprtr/pumpdotfun-sdk",
+    "path": "src/bondingCurveAccount.ts",
+    "commit": "3507b88e7c6371ec42cc111226b6e07bc599b867",
+    "sha256": "6d6fb197fba390c0094a1f8d93522c5fedb1990b6c80e657430924df1e08ce18",
+    "symbol": "virtualTokenReserves + amount",
+    "bps": 10000
+  },
+  "rug-check-mcp": {
+    "repo": "kukapay/rug-check-mcp",
+    "path": "main.py",
+    "commit": "9707e02a4d09f440f23cebc1c888ae36a7a338ff",
+    "sha256": "30ebcddd453d553ff5d50a40c5edacd0e5fa642036496a6295faebfe6b671e2e",
+    "symbol": "SOLSNIFFER_API_KEY"
+  },
+  "solana-trading-bot": {
+    "repo": "warp-id/solana-trading-bot",
+    "path": "filters/renounced.filter.ts",
+    "commit": "4c9304ace338544b1295d6dd11772f5661f9d250",
+    "sha256": "9496e7ba2e4d8746b8c8d743d82fa40552f219dfceb4187da6344b0f8e22d844",
+    "symbol": "freezeAuthorityOption",
+    "authorities": [
+      "mintAuthority",
+      "freezeAuthority"
+    ]
+  },
+  "helius-sdk": {
+    "repo": "helius-labs/helius-sdk",
+    "path": "src/rpc/methods/getPriorityFeeEstimate.ts",
+    "commit": "8af67a1705de36dee7ba2d8e9b5ae6dcb66dfac3",
+    "sha256": "cbfe22734bc4004a596b5dcb45e0ac896ad7d6b57ab1cd7a56ab4ebd58408104",
+    "symbol": "getPriorityFeeEstimate"
+  },
+  "searcher-examples": {
+    "repo": "jito-labs/searcher-examples",
+    "path": "cli/src/main.rs",
+    "commit": "efa92a9f90f3954532057324b6f81c6120466fb8",
+    "sha256": "8c2a83e88b269a7d1497f98a50ded2641f731a15463c98e0e27ca615b856960a",
+    "symbol": "tip_account"
+  },
+  "freqtrade": {
+    "repo": "freqtrade/freqtrade",
+    "path": "freqtrade/strategy/interface.py",
+    "commit": "edb4f27f98e692ed6a36cccc44238768f0968498",
+    "sha256": "1abff66f9c8e0746396fe94bb6cddabf0274718d0affba237eebc3a680eecf73",
+    "symbol": "trailing_stop_positive_offset",
+    "trail": [
+      "trailing_stop_positive",
+      "trailing_stop_positive_offset"
+    ]
+  },
+  "eliza": {
+    "repo": "elizaOS/eliza",
+    "path": "packages/core/src/types/agent-event.vibe",
+    "commit": "e54243f3b9848cce78b260f5ae3c25ace4fc85b2",
+    "sha256": "e7fad14b4aa9d7834fc776c1606be5a3c64ef111a81dd9b981fc18149570fd8f",
+    "symbol": "AgentEventPayload",
+    "streams": [
+      "lifecycle",
+      "tool",
+      "assistant",
+      "error",
+      "heartbeat",
+      "message",
+      "action",
+      "evaluator",
+      "provider",
+      "memory"
+    ]
+  }
+}
