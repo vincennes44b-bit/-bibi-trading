@@ -1,6 +1,6 @@
 # Bibi V2 · 6 portefeuilles fictifs
 
-**23/12/2026 à 03h57 · Paris**   /   Cycle 4   /   Départ le 23/12 à 01h12
+**23/12/2026 à 04h58 · Paris**   /   Cycle 5   /   Départ le 23/12 à 01h12
 
 ![Valeur totale et évolution des six stratégies](performance.svg)
 
@@ -10,12 +10,12 @@
 
 | Stratégie | Valeur | Gain net | Position |
 |:---|---:|---:|:---|
-| **Original** | 8,9383 € | -0,0617 € | ETH |
+| **Original** | 8,9243 € | -0,0757 € | ETH |
 | **Momentum** | 9,0000 € | +0,0000 € | Euros |
 | **Rebond** | 9,0000 € | +0,0000 € | Euros |
 | **Flow** | 9,0000 € | +0,0000 € | Euros |
 | **Fusion** | 9,0000 € | +0,0000 € | Euros |
-| **Bitcoin** | 8,8697 € | -0,1303 € | BTC |
+| **Bitcoin** | 8,8362 € | -0,1638 € | BTC |
 
 ## Décisions du dernier cycle
 
@@ -30,27 +30,27 @@
 
 | Stratégie | Rendement | Écart BTC¹ | Repli max. | Ventes |
 |:---|---:|---:|---:|---:|
-| Original | -0,69 % | +0,76 | 1,09 % | 0 |
-| Momentum | +0,00 % | +1,45 | 0,00 % | 0 |
-| Rebond | +0,00 % | +1,45 | 0,00 % | 0 |
-| Flow | +0,00 % | +1,45 | 0,00 % | 0 |
-| Fusion | +0,00 % | +1,45 | 0,00 % | 0 |
-| Bitcoin | -1,45 % | — | 2,19 % | 0 |
+| Original | -0,84 % | +0,98 | 1,09 % | 0 |
+| Momentum | +0,00 % | +1,82 | 0,00 % | 0 |
+| Rebond | +0,00 % | +1,82 | 0,00 % | 0 |
+| Flow | +0,00 % | +1,82 | 0,00 % | 0 |
+| Fusion | +0,00 % | +1,82 | 0,00 % | 0 |
+| Bitcoin | -1,82 % | — | 2,19 % | 0 |
 
 ¹ Écart de rendement en points de pourcentage. Le repli maximal mesure la plus forte baisse depuis un sommet observé. Les courbes identiques se superposent.
 
 ## Signaux
 
-395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 20,9 s
+395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 22,5 s
 
 | Paire | Prévision 6 h² | Carnet³ | Achats³ | Signaux |
 |:---|---:|---:|---:|:---|
-| BTC/EUR | — | 49,5 % | 80,3 % | — |
-| ETH/EUR | +0,59 % | 49,9 % | 89,0 % | — |
-| SOL/EUR | — | 35,0 % | 50,2 % | — |
-| XRP/EUR | +1,06 % | 43,8 % | 70,2 % | Original |
-| ADA/EUR | — | 44,1 % | 0,3 % | — |
-| PEPE/EUR | +1,47 % | 62,8 % | 5,4 % | Original |
+| BTC/EUR | — | 22,2 % | 65,5 % | — |
+| ETH/EUR | -0,12 % | 23,1 % | 96,1 % | — |
+| SOL/EUR | -1,61 % | 40,6 % | 85,4 % | — |
+| XRP/EUR | +0,57 % | 56,0 % | 95,6 % | — |
+| ADA/EUR | +0,48 % | 49,8 % | 44,4 % | — |
+| DOGE/EUR | -0,20 % | 49,9 % | 45,5 % | — |
 
 ² Prévision brute du modèle après validation historique. Un tiret indique une prévision indisponible ou filtrée.
 
