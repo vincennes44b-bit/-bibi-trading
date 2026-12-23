@@ -1,0 +1,17 @@
+{
+  "cash": 9.0,
+  "positions": {},
+  "seen": {},
+  "events": [],
+  "cycles": 1,
+  "trades": 0,
+  "fees": 0,
+  "market": {
+    "eurusd": 1.0678,
+    "sol_eur": 55.29949428731972,
+    "fee_eur": 0.000783704433039895,
+    "slot": 485167089
+  },
+  "status": "Relevé effectué",
+  "last": "2026-12-23 22:35:21 UTC"
+}
