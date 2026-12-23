@@ -1,5 +1,6 @@
 """X9: read-only quotes. No trading, signing, wallet or secret interface."""
 import json, math, time, re
+from urllib.error import URLError
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -24,8 +25,13 @@ def get(url,method=None):
     data=json.dumps(dict(jsonrpc='2.0',id=1,method=method,params=[])).encode() if method else None
     headers={'Accept':'application/json','User-Agent':'BibiX9-paper/1.0'}
     if method: headers['Content-Type']='application/json'
-    with urlopen(Request(url,data,headers),timeout=6) as res:
-        return json.loads(res.read(4000000))
+    for attempt in range(2):
+        try:
+            with urlopen(Request(url,data,headers),timeout=8) as res:
+                return json.loads(res.read(4000000))
+        except (URLError,TimeoutError) as err:
+            if attempt or getattr(err,'code',500)<500: raise
+            time.sleep(1)
 def rpc(method):
     return get('https://api.mainnet-beta.solana.com',method)['result']
 def optional(label,fn,default):
@@ -107,7 +113,7 @@ def scan(s):
             if time.time()-s['seen'].get(m,0)<86400: continue
             if m not in best or p['liquidity']['usd']>best[m]['liquidity']['usd']: best[m]=p
     stats['signaux']=len(best)
-    if ms and stats['Dex / HTTPError']>=math.ceil(len(ms)/30): raise RuntimeError('DEX unavailable')
+    if ms and sum(v for k,v in stats.items() if k.startswith('Dex /'))>=math.ceil(len(ms)/30): stats['flux DEX absent']=1
     return sorted(best.items(),key=lambda z:z[1]['volume']['m5'],reverse=True)[:4]
 def initial():
     return dict(cash=9.,positions={},seen={},events=[],cycles=0,trades=0,fees=0)
@@ -121,14 +127,17 @@ def exit_reason(pos,value):
     if pos['peak']>=pos['cost']*(1+TRAIL['trailing_stop_positive_offset']) and value<=pos['peak']*(1-TRAIL['trailing_stop_positive']): return 'suiveur'
     if time.time()-pos['at']>=3600*4: return 'durée'
 def trade(s):
+    started=time.monotonic()
     with ThreadPoolExecutor(5) as ex:
         fxjob=ex.submit(fx)
         tipjob=ex.submit(optional,'Jito forfait',tip,20000)
         prjob=ex.submit(optional,'priorité forfait',priority,10000)
         slotjob=ex.submit(rpc,'getSlot')
-        candidates=scan(s)
+        scanjob=ex.submit(scan,s)
         rate=fxjob.result()
+        candidates=optional('découverte',scanjob.result,[])
         slot=slotjob.result()
+        if time.monotonic()-started>25: slot=rpc('getSlot')
         sol=quote(SOL,USD,10000000,slot)/10000/rate
         assert 0<sol<10000
         base=(5000+prjob.result())*sol/1e9
@@ -140,6 +149,8 @@ def trade(s):
         if not q: continue
         pos['mark']=q*.995/1e6/rate-fee+pos['rent']*sol
         why=exit_reason(pos,pos['mark'])
+        if why: pos['pending']=why
+        why=pos.get('pending')
         if not why or s['cash']<fee: continue
         out=optional('devis vente',lambda:retry(m,USD,pos['units'],q,slot),None)
         if out is None: continue
@@ -154,12 +165,13 @@ def trade(s):
         s['trades']+=1
         event(s,f"Vente {why} {m} · {proceeds-pos['cost']:+.4f} EUR · {out} µUSDC")
         del s['positions'][m]
-    if not .001<sol or fee>.05 or len(s['positions'])>=2 or any(p['mark'] is None for p in s['positions'].values()): return
+    if fee>.05 or len(s['positions'])>=2 or any(p['mark'] is None for p in s['positions'].values()): return
     budget=min(2.,s['cash']-rent-fee-.25)
     if budget<1: return
     n=int(budget*rate*1e6)
     for m,p in candidates:
         if m in s['positions']: continue
+        if time.monotonic()-started>75: break
         cause=optional('rapport',lambda:risk(m,p['pairAddress']),'rapport absent')
         if cause:
             stats[cause]+=1
@@ -184,7 +196,7 @@ def trade(s):
         cost=n/1e6/rate+fee+rent
         s['cash']-=cost
         s['fees']+=fee
-        s['positions'][m]=dict(units=units,at=time.time(),cost=cost,peak=cost,rent=.00203928,mark=None)
+        s['positions'][m]=dict(first_quote=first,reverse_test=rev,entry_usdc_micro=n,entry_slot=slot,units=units,at=time.time(),cost=cost,peak=cost,rent=.00203928,mark=None)
         event(s,f'Achat {m} · {cost:.4f} EUR dont dépôt {rent:.4f} · {units} unités brutes')
         break
 def save(s):
@@ -204,17 +216,21 @@ def save(s):
     Path('tmp.json').replace(STATE)
     print('\n'.join(lines[:16]))
 if __name__=='__main__':
+    if not __debug__: raise RuntimeError('Checks require normal Python mode')
+    if not STATE.exists() and Path('DASHBOARD.md').exists(): raise RuntimeError('Missing prior state')
     s=json.loads(STATE.read_text()) if STATE.exists() else initial()
     s['cycles']+=1
+    assert len(SRC)==9 and __debug__
     s['seen']={m:t for m,t in s['seen'].items() if time.time()-t<86400}
     s.pop('market',None)
     for p in s['positions'].values(): p['mark']=None
     try:
         trade(s)
-        s['status']='Relevé effectué' if stats['tokens observés'] else 'Flux de découverte indisponible'
+        s['status']='Relevé effectué' if stats['tokens observés'] and not stats['flux DEX absent'] else 'Flux de découverte indisponible'
     except Exception as err:
         import traceback
         traceback.print_exc()
         s['status']='Données incomplètes · '+type(err).__name__+' '+str(getattr(err,'code',''))
+    s['checks']=dict(stats)
     s['last']=utc().strftime('%Y-%m-%d %H:%M:%S UTC')
     save(s)
