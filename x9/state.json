@@ -1,5 +1,5 @@
 {
-  "cash": 1.898769229834702,
+  "cash": 1.8982036412419017,
   "positions": {},
   "seen": {
     "5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump": 1798069988.822484,
@@ -10,7 +10,8 @@
     "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump": 1798135698.3248208,
     "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump": 1798138375.7258127,
     "8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump": 1798140798.3888197,
-    "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": 1798147901.7854226
+    "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": 1798147901.7854226,
+    "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump": 1798150255.455177
   },
   "events": [
     {
@@ -147,21 +148,31 @@
       "data": {
         "message": "Achat échoué Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump"
       }
+    },
+    {
+      "runId": 31,
+      "seq": 15,
+      "stream": "action",
+      "ts": "2026-12-24T22:10:55.455200+00:00",
+      "data": {
+        "message": "Achat échoué 6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump"
+      }
     }
   ],
-  "cycles": 30,
+  "cycles": 31,
   "trades": 6,
-  "fees": 0.013624160143281511,
+  "fees": 0.014189748736081885,
   "status": "Relevé effectué",
-  "last": "2026-12-24 21:31:41 UTC",
+  "last": "2026-12-24 22:10:55 UTC",
   "checks": {
-    "tokens observés": 47,
+    "Gecko / 429": 3,
+    "tokens observés": 26,
     "signaux": 2
   },
   "market": {
     "eurusd": 1.0695,
-    "sol_eur": 56.315381019167845,
-    "fee_eur": 0.000784135365310893,
-    "slot": 485548315
+    "sol_eur": 56.5588592800374,
+    "fee_eur": 0.0009126337533426835,
+    "slot": 485559217
   }
 }
