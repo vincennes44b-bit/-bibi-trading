@@ -72,20 +72,21 @@
       }
     }
   ],
-  "cycles": 19,
+  "cycles": 20,
   "trades": 3,
   "fees": 0.0068186627291627645,
   "status": "Relevé effectué",
-  "last": "2026-12-24 13:25:44 UTC",
+  "last": "2026-12-24 14:21:14 UTC",
   "checks": {
-    "tokens observés": 56,
+    "tokens observés": 69,
     "signaux": 2,
-    "alerte RugCheck": 2
+    "concentration": 1,
+    "alerte RugCheck": 1
   },
   "market": {
     "eurusd": 1.0678,
-    "sol_eur": 56.662577261659486,
-    "fee_eur": 0.0011332515452331898,
-    "slot": 485414013
+    "sol_eur": 56.68636448773178,
+    "fee_eur": 0.0013762315570331521,
+    "slot": 485429326
   }
 }
