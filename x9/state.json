@@ -1,11 +1,25 @@
 {
-  "cash": 6.301794211067428,
-  "positions": {},
+  "cash": 4.183824064932598,
+  "positions": {
+    "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump": {
+      "first_quote": 15053279138,
+      "reverse_test": 2089538,
+      "entry_usdc_micro": 2139000,
+      "entry_slot": 485468265,
+      "units": 14978012742,
+      "at": 1798130539.2952147,
+      "cost": 2.1179701461348293,
+      "peak": 2.1179701461348293,
+      "rent": 0.00203928,
+      "mark": null
+    }
+  },
   "seen": {
     "5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump": 1798069988.822484,
     "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump": 1798079345.4164422,
     "8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump": 1798082470.1184914,
-    "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798089239.6585765
+    "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798089239.6585765,
+    "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump": 1798130539.2952092
   },
   "events": [
     {
@@ -70,21 +84,31 @@
       "data": {
         "message": "Vente durée 4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump · +0.0130 EUR · 2149210 µUSDC"
       }
+    },
+    {
+      "runId": 23,
+      "seq": 7,
+      "stream": "action",
+      "ts": "2026-12-24T16:42:19.295234+00:00",
+      "data": {
+        "message": "Achat 4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump · 2.1180 EUR dont dépôt 0.1173 · 14978012742 unités brutes"
+      }
     }
   ],
-  "cycles": 22,
+  "cycles": 23,
   "trades": 3,
-  "fees": 0.0068186627291627645,
+  "fees": 0.007484541957961268,
   "status": "Relevé effectué",
-  "last": "2026-12-24 15:56:05 UTC",
+  "last": "2026-12-24 16:42:19 UTC",
   "checks": {
-    "tokens observés": 66,
-    "signaux": 0
+    "tokens observés": 68,
+    "signaux": 2,
+    "alerte RugCheck": 1
   },
   "market": {
     "eurusd": 1.0695,
-    "sol_eur": 57.50406732117813,
-    "fee_eur": 0.00069309652342216,
-    "slot": 485455517
+    "sol_eur": 57.52239364188874,
+    "fee_eur": 0.0006658792287985041,
+    "slot": 485468265
   }
 }
