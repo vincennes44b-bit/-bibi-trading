@@ -1,19 +1,6 @@
 {
-  "cash": 4.183824064932598,
-  "positions": {
-    "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump": {
-      "first_quote": 15053279138,
-      "reverse_test": 2089538,
-      "entry_usdc_micro": 2139000,
-      "entry_slot": 485468265,
-      "units": 14978012742,
-      "at": 1798130539.2952147,
-      "cost": 2.1179701461348293,
-      "peak": 2.1179701461348293,
-      "rent": 0.00203928,
-      "mark": null
-    }
-  },
+  "cash": 4.316365180476123,
+  "positions": {},
   "seen": {
     "5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump": 1798069988.822484,
     "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump": 1798079345.4164422,
@@ -93,22 +80,31 @@
       "data": {
         "message": "Achat 4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump · 2.1180 EUR dont dépôt 0.1173 · 14978012742 unités brutes"
       }
+    },
+    {
+      "runId": 24,
+      "seq": 8,
+      "stream": "action",
+      "ts": "2026-12-24T17:25:00.182701+00:00",
+      "data": {
+        "message": "Vente stop 4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump · -1.9854 EUR · 17852 µUSDC"
+      }
     }
   ],
-  "cycles": 23,
-  "trades": 3,
-  "fees": 0.007484541957961268,
+  "cycles": 24,
+  "trades": 4,
+  "fees": 0.00850562681462326,
   "status": "Relevé effectué",
-  "last": "2026-12-24 16:42:19 UTC",
+  "last": "2026-12-24 17:25:00 UTC",
   "checks": {
     "tokens observés": 68,
-    "signaux": 2,
+    "signaux": 1,
     "alerte RugCheck": 1
   },
   "market": {
     "eurusd": 1.0695,
-    "sol_eur": 57.52239364188874,
-    "fee_eur": 0.0006658792287985041,
-    "slot": 485468265
+    "sol_eur": 57.30958391771856,
+    "fee_eur": 0.0010210848566619916,
+    "slot": 485480061
   }
 }
