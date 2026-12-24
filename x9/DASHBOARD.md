@@ -1,23 +1,23 @@
 # Bibi X9 · Solana
-**Simulation uniquement** · départ 9 € · 2026-12-24 09:10:55 UTC
+**Simulation uniquement** · départ 9 € · 2026-12-24 09:57:40 UTC
 
 | Capital estimé | Liquidités | Positions | Ventes | Passages |
 |---:|---:|---:|---:|---:|
-| 6.2993 € | 4.1751 € | 1 | 2 | 14 |
+| 6.3018 € | 6.3018 € | 0 | 3 | 15 |
 
 Relevé effectué
 
-Frais réseau simulés cumulés 0.00541 €
+Frais réseau simulés cumulés 0.00682 €
 
 ## Dernier contrôle
-- tokens observés · 65
-- paire incomplète / KeyError · 1
-- signaux · 0
+- tokens observés · 77
+- signaux · 2
+- alerte RugCheck · 2
 
 ## Positions
-- 4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump · 1606939529 unités brutes
 
 ## Journal fictif
+- 2026-12-24T09:57:39 UTC · Vente durée 4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump · +0.0130 EUR · 2149210 µUSDC
 - 2026-12-24T05:13:59 UTC · Achat 4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump · 2.1137 EUR dont dépôt 0.1130 · 1606939529 unités brutes
 - 2026-12-24T03:21:10 UTC · Achat échoué 8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump
 - 2026-12-24T03:21:06 UTC · Vente stop E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump · -1.9961 EUR · 7269 µUSDC
