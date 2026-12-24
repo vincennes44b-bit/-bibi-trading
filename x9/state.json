@@ -1,19 +1,6 @@
 {
-  "cash": 6.886186193024911,
-  "positions": {
-    "5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump": {
-      "first_quote": 18684297949,
-      "reverse_test": 2086071,
-      "entry_usdc_micro": 2135600,
-      "entry_slot": 485188645,
-      "units": 18590876459,
-      "at": 1798069988.8224897,
-      "cost": 2.113813806975089,
-      "peak": 2.1376558094664726,
-      "rent": 0.00203928,
-      "mark": 2.1376558094664726
-    }
-  },
+  "cash": 8.285491129463663,
+  "positions": {},
   "seen": {
     "5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump": 1798069988.822484
   },
@@ -26,21 +13,30 @@
       "data": {
         "message": "Achat 5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump · 2.1138 EUR dont dépôt 0.1130 · 18590876459 unités brutes"
       }
+    },
+    {
+      "runId": 6,
+      "seq": 1,
+      "stream": "action",
+      "ts": "2026-12-24T01:40:39.604283+00:00",
+      "data": {
+        "message": "Vente stop 5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump · -0.7145 EUR · 1374494 µUSDC"
+      }
     }
   ],
-  "cycles": 5,
-  "trades": 0,
-  "fees": 0.0008310488855590933,
+  "cycles": 6,
+  "trades": 1,
+  "fees": 0.001467872753980146,
   "status": "Relevé effectué",
-  "last": "2026-12-24 00:28:24 UTC",
+  "last": "2026-12-24 01:40:39 UTC",
   "checks": {
-    "tokens observés": 64,
+    "tokens observés": 75,
     "signaux": 0
   },
   "market": {
     "eurusd": 1.0678,
-    "sol_eur": 55.44830492601611,
-    "fee_eur": 0.0009426766320471999,
-    "slot": 485198452
+    "sol_eur": 55.275051507772986,
+    "fee_eur": 0.0006368238684210525,
+    "slot": 485218535
   }
 }
