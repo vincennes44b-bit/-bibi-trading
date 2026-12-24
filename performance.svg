@@ -3,43 +3,43 @@
 <rect width="760" height="720" rx="26" fill="#0c1c2b"/>
 <g font-family="DejaVu Sans, sans-serif">
 <text x="32" y="46" text-anchor="start" font-weight="700" font-size="24" fill="#57d6c6">BIBI   /   V2</text>
-<text x="728" y="46" text-anchor="end" font-weight="700" font-size="19" fill="#b5cadc">SIMULATION   ·   24/12   09:19</text>
+<text x="728" y="46" text-anchor="end" font-weight="700" font-size="19" fill="#b5cadc">SIMULATION   ·   24/12   10:31</text>
 <text x="32" y="96" text-anchor="start" font-weight="400" font-size="22" fill="#9eb4c9">Total des six portefeuilles</text>
-<text x="30" y="157" text-anchor="start" font-weight="700" font-size="54" fill="#f8fbff">54,005 €</text>
-<text x="728" y="151" text-anchor="end" font-weight="700" font-size="24" fill="#57d6c6">+0,005 €   /   +0,01 %</text>
+<text x="30" y="157" text-anchor="start" font-weight="700" font-size="54" fill="#f8fbff">54,098 €</text>
+<text x="728" y="151" text-anchor="end" font-weight="700" font-size="24" fill="#57d6c6">+0,098 €   /   +0,18 %</text>
 <path d="M32 184 L728 184" fill="none" stroke="#2a4154" stroke-width="1"/>
 <text x="32" y="224" text-anchor="start" font-weight="700" font-size="25" fill="#f8fbff">Performance depuis le départ</text>
 <path d="M120 258.0 L725 258.0" fill="none" stroke="#294254" stroke-width="1"/>
-<text x="105" y="264" text-anchor="end" font-weight="400" font-size="17" fill="#9eb4c9">0,64 %</text>
-<path d="M120 284.5644193847177 L725 284.5644193847177" fill="none" stroke="#536b7d" stroke-width="1"/>
-<text x="105" y="291" text-anchor="end" font-weight="400" font-size="17" fill="#9eb4c9">0,00 %</text>
+<text x="105" y="264" text-anchor="end" font-weight="400" font-size="17" fill="#9eb4c9">0,78 %</text>
+<path d="M120 289.2366658289932 L725 289.2366658289932" fill="none" stroke="#536b7d" stroke-width="1"/>
+<text x="105" y="295" text-anchor="end" font-weight="400" font-size="17" fill="#9eb4c9">0,00 %</text>
 <path d="M120 413.0 L725 413.0" fill="none" stroke="#294254" stroke-width="1"/>
 <text x="105" y="419" text-anchor="end" font-weight="400" font-size="17" fill="#9eb4c9">-3,07 %</text>
-<path d="M120.0 291.6 L138.9 317.1 L156.9 330.2 L171.8 313.2 L190.9 319.7 L210.2 310.0 L228.1 312.4 L252.4 312.4 L273.1 310.2 L295.3 316.0 L314.1 318.4 L331.1 318.1 L349.6 309.0 L374.6 328.6 L389.7 346.1 L408.1 346.1 L427.0 346.1 L445.7 346.1 L462.9 346.1 L483.9 346.1 L499.2 346.1 L517.3 353.1 L528.6 355.1 L545.6 342.9 L556.9 340.9 L573.0 340.6 L591.5 338.3 L609.7 341.7 L624.2 339.7 L643.0 331.2 L662.6 324.9 L680.5 313.2 L704.4 314.6 L725.0 292.4" fill="none" stroke="#57d6c6" stroke-width="3" stroke-linejoin="round"/>
-<path d="M120.0 284.6 L138.9 284.6 L156.9 284.6 L171.8 284.6 L190.9 284.6 L210.2 284.6 L228.1 284.6 L252.4 284.6 L273.1 292.1 L295.3 303.8 L314.1 294.5 L331.1 298.0 L349.6 290.9 L374.6 310.9 L389.7 316.1 L408.1 316.1 L427.0 316.1 L445.7 316.1 L462.9 316.1 L483.9 323.2 L499.2 326.6 L517.3 330.1 L528.6 332.1 L545.6 319.8 L556.9 317.8 L573.0 317.5 L591.5 315.2 L609.7 318.6 L624.2 318.6 L643.0 318.6 L662.6 318.6 L680.5 318.6 L704.4 318.6 L725.0 325.7" fill="none" stroke="#a599ff" stroke-width="3" stroke-linejoin="round"/>
-<path d="M120.0 284.6 L138.9 284.6 L156.9 284.6 L171.8 284.6 L190.9 284.6 L210.2 284.6 L228.1 284.6 L252.4 284.6 L273.1 284.6 L295.3 284.6 L314.1 284.6 L331.1 284.6 L349.6 284.6 L374.6 284.6 L389.7 284.6 L408.1 284.6 L427.0 293.1 L445.7 299.9 L462.9 281.7 L483.9 277.1 L499.2 272.1 L517.3 268.9 L528.6 268.0 L545.6 258.0 L556.9 258.0 L573.0 258.0 L591.5 258.0 L609.7 258.0 L624.2 258.0 L643.0 258.0 L662.6 258.0 L680.5 258.0 L704.4 258.0 L725.0 258.0" fill="none" stroke="#f9ad7d" stroke-width="3" stroke-linejoin="round"/>
-<path d="M120.0 284.6 L138.9 284.6 L156.9 284.6 L171.8 284.6 L190.9 284.6 L210.2 284.6 L228.1 284.6 L252.4 284.6 L273.1 284.6 L295.3 284.6 L314.1 284.6 L331.1 284.6 L349.6 294.0 L374.6 304.9 L389.7 316.0 L408.1 314.3 L427.0 297.1 L445.7 309.3 L462.9 296.8 L483.9 296.8 L499.2 303.8 L517.3 313.2 L528.6 313.5 L545.6 307.7 L556.9 306.5 L573.0 310.0 L591.5 302.6 L609.7 305.6 L624.2 306.8 L643.0 314.2 L662.6 314.3 L680.5 294.9 L704.4 297.2 L725.0 270.1" fill="none" stroke="#6bbaff" stroke-width="3" stroke-linejoin="round"/>
-<path d="M120.0 284.6 L138.9 284.6 L156.9 284.6 L171.8 284.6 L190.9 284.6 L210.2 284.6 L228.1 284.6 L252.4 284.6 L273.1 284.6 L295.3 284.6 L314.1 284.6 L331.1 284.6 L349.6 284.6 L374.6 284.6 L389.7 284.6 L408.1 284.6 L427.0 284.6 L445.7 284.6 L462.9 284.6 L483.9 284.6 L499.2 284.6 L517.3 284.6 L528.6 284.6 L545.6 284.6 L556.9 284.6 L573.0 284.6 L591.5 284.6 L609.7 284.6 L624.2 284.6 L643.0 284.6 L662.6 284.6 L680.5 284.6 L704.4 284.6 L725.0 284.6" fill="none" stroke="#eb8ec0" stroke-width="3" stroke-linejoin="round"/>
-<path d="M120.0 299.1 L138.9 337.5 L156.9 376.3 L171.8 345.1 L190.9 360.7 L210.2 337.8 L228.1 349.5 L252.4 333.1 L273.1 330.7 L295.3 345.9 L314.1 340.7 L331.1 338.9 L349.6 325.4 L374.6 359.2 L389.7 397.0 L408.1 413.0 L427.0 371.3 L445.7 364.6 L462.9 368.3 L483.9 344.8 L499.2 344.1 L517.3 362.7 L528.6 363.3 L545.6 351.8 L556.9 349.5 L573.0 356.3 L591.5 341.6 L609.7 347.6 L624.2 350.1 L643.0 345.3 L662.6 345.5 L680.5 292.3 L704.4 299.5 L725.0 274.1" fill="none" stroke="#f9d257" stroke-width="3" stroke-linejoin="round"/>
+<path d="M120.0 296.0 L138.2 320.6 L155.6 333.2 L170.0 316.9 L188.4 323.1 L206.9 313.7 L224.2 316.1 L247.6 316.0 L267.5 313.9 L289.0 319.6 L307.1 321.8 L323.5 321.5 L341.3 312.7 L365.5 331.7 L380.0 348.5 L397.7 348.5 L416.0 348.5 L434.0 348.5 L450.6 348.5 L470.8 348.5 L485.5 348.5 L503.0 355.3 L513.9 357.2 L530.3 345.4 L541.1 343.5 L556.6 343.2 L574.5 341.0 L592.1 344.3 L606.1 342.4 L624.2 334.1 L643.0 328.1 L660.3 316.8 L683.4 318.2 L703.2 296.8 L725.0 296.5" fill="none" stroke="#57d6c6" stroke-width="3" stroke-linejoin="round"/>
+<path d="M120.0 289.2 L138.2 289.2 L155.6 289.2 L170.0 289.2 L188.4 289.2 L206.9 289.2 L224.2 289.2 L247.6 289.2 L267.5 296.5 L289.0 307.7 L307.1 298.8 L323.5 302.2 L341.3 295.3 L365.5 314.6 L380.0 319.6 L397.7 319.6 L416.0 319.6 L434.0 319.6 L450.6 319.6 L470.8 326.5 L485.5 329.8 L503.0 333.1 L513.9 335.0 L530.3 323.2 L541.1 321.2 L556.6 320.9 L574.5 318.7 L592.1 322.0 L606.1 322.0 L624.2 322.0 L643.0 322.0 L660.3 322.0 L683.4 322.0 L703.2 328.9 L725.0 315.4" fill="none" stroke="#a599ff" stroke-width="3" stroke-linejoin="round"/>
+<path d="M120.0 289.2 L138.2 289.2 L155.6 289.2 L170.0 289.2 L188.4 289.2 L206.9 289.2 L224.2 289.2 L247.6 289.2 L267.5 289.2 L289.0 289.2 L307.1 289.2 L323.5 289.2 L341.3 289.2 L365.5 289.2 L380.0 289.2 L397.7 289.2 L416.0 297.5 L434.0 304.1 L450.6 286.5 L470.8 282.1 L485.5 277.3 L503.0 274.2 L513.9 273.3 L530.3 263.6 L541.1 263.6 L556.6 263.6 L574.5 263.6 L592.1 263.6 L606.1 263.6 L624.2 263.6 L643.0 263.6 L660.3 263.6 L683.4 263.6 L703.2 263.6 L725.0 263.6" fill="none" stroke="#f9ad7d" stroke-width="3" stroke-linejoin="round"/>
+<path d="M120.0 289.2 L138.2 289.2 L155.6 289.2 L170.0 289.2 L188.4 289.2 L206.9 289.2 L224.2 289.2 L247.6 289.2 L267.5 289.2 L289.0 289.2 L307.1 289.2 L323.5 289.2 L341.3 298.3 L365.5 308.8 L380.0 319.5 L397.7 317.9 L416.0 301.3 L434.0 313.0 L450.6 301.1 L470.8 301.1 L485.5 307.8 L503.0 316.8 L513.9 317.1 L530.3 311.5 L541.1 310.4 L556.6 313.7 L574.5 306.6 L592.1 309.5 L606.1 310.7 L624.2 317.8 L643.0 317.9 L660.3 299.2 L683.4 301.4 L703.2 275.3 L725.0 261.5" fill="none" stroke="#6bbaff" stroke-width="3" stroke-linejoin="round"/>
+<path d="M120.0 289.2 L138.2 289.2 L155.6 289.2 L170.0 289.2 L188.4 289.2 L206.9 289.2 L224.2 289.2 L247.6 289.2 L267.5 289.2 L289.0 289.2 L307.1 289.2 L323.5 289.2 L341.3 289.2 L365.5 289.2 L380.0 289.2 L397.7 289.2 L416.0 289.2 L434.0 289.2 L450.6 289.2 L470.8 289.2 L485.5 289.2 L503.0 289.2 L513.9 289.2 L530.3 289.2 L541.1 289.2 L556.6 289.2 L574.5 289.2 L592.1 289.2 L606.1 289.2 L624.2 289.2 L643.0 289.2 L660.3 289.2 L683.4 289.2 L703.2 289.2 L725.0 296.5" fill="none" stroke="#eb8ec0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M120.0 303.3 L138.2 340.2 L155.6 377.6 L170.0 347.6 L188.4 362.6 L206.9 340.5 L224.2 351.8 L247.6 336.0 L267.5 333.7 L289.0 348.3 L307.1 343.4 L323.5 341.6 L341.3 328.6 L365.5 361.1 L380.0 397.6 L397.7 413.0 L416.0 372.9 L434.0 366.3 L450.6 370.0 L470.8 347.3 L485.5 346.6 L503.0 364.5 L513.9 365.1 L530.3 354.0 L541.1 351.8 L556.6 358.3 L574.5 344.2 L592.1 350.0 L606.1 352.3 L624.2 347.8 L643.0 347.9 L660.3 296.7 L683.4 303.7 L703.2 279.2 L725.0 258.0" fill="none" stroke="#f9d257" stroke-width="3" stroke-linejoin="round"/>
 <text x="120" y="451" text-anchor="start" font-weight="400" font-size="18" fill="#9eb4c9">23/12  01:12</text>
-<text x="725" y="451" text-anchor="end" font-weight="400" font-size="18" fill="#9eb4c9">24/12  09:19</text>
+<text x="725" y="451" text-anchor="end" font-weight="400" font-size="18" fill="#9eb4c9">24/12  10:31</text>
 <path d="M32 475 L728 475" fill="none" stroke="#2a4154" stroke-width="1"/>
 <circle cx="41" cy="521" r="7" fill="#57d6c6"/>
 <text x="60" y="528" text-anchor="start" font-weight="700" font-size="22" fill="#f8fbff">Original</text>
-<text x="349" y="528" text-anchor="end" font-weight="700" font-size="21" fill="#57d6c6">-0,19 %</text>
+<text x="349" y="528" text-anchor="end" font-weight="700" font-size="21" fill="#57d6c6">-0,18 %</text>
 <circle cx="393" cy="521" r="7" fill="#a599ff"/>
 <text x="412" y="528" text-anchor="start" font-weight="700" font-size="22" fill="#f8fbff">Momentum</text>
-<text x="701" y="528" text-anchor="end" font-weight="700" font-size="21" fill="#a599ff">-0,98 %</text>
+<text x="701" y="528" text-anchor="end" font-weight="700" font-size="21" fill="#a599ff">-0,65 %</text>
 <circle cx="41" cy="589" r="7" fill="#f9ad7d"/>
 <text x="60" y="596" text-anchor="start" font-weight="700" font-size="22" fill="#f8fbff">Rebond</text>
 <text x="349" y="596" text-anchor="end" font-weight="700" font-size="21" fill="#f9ad7d">+0,64 %</text>
 <circle cx="393" cy="589" r="7" fill="#6bbaff"/>
 <text x="412" y="596" text-anchor="start" font-weight="700" font-size="22" fill="#f8fbff">Flow</text>
-<text x="701" y="596" text-anchor="end" font-weight="700" font-size="21" fill="#6bbaff">+0,35 %</text>
+<text x="701" y="596" text-anchor="end" font-weight="700" font-size="21" fill="#6bbaff">+0,69 %</text>
 <circle cx="41" cy="657" r="7" fill="#eb8ec0"/>
 <text x="60" y="664" text-anchor="start" font-weight="700" font-size="22" fill="#f8fbff">Fusion</text>
-<text x="349" y="664" text-anchor="end" font-weight="700" font-size="21" fill="#eb8ec0">+0,00 %</text>
+<text x="349" y="664" text-anchor="end" font-weight="700" font-size="21" fill="#eb8ec0">-0,18 %</text>
 <circle cx="393" cy="657" r="7" fill="#f9d257"/>
 <text x="412" y="664" text-anchor="start" font-weight="700" font-size="22" fill="#f8fbff">Bitcoin</text>
-<text x="701" y="664" text-anchor="end" font-weight="700" font-size="21" fill="#f9d257">+0,25 %</text>
+<text x="701" y="664" text-anchor="end" font-weight="700" font-size="21" fill="#f9d257">+0,78 %</text>
 </g></svg>
