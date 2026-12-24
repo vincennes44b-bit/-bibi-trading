@@ -9,9 +9,9 @@
       "units": 18590876459,
       "at": 1798069988.8224897,
       "cost": 2.113813806975089,
-      "peak": 2.113813806975089,
+      "peak": 2.1376558094664726,
       "rent": 0.00203928,
-      "mark": null
+      "mark": 2.1376558094664726
     }
   },
   "seen": {
@@ -28,21 +28,19 @@
       }
     }
   ],
-  "cycles": 4,
+  "cycles": 5,
   "trades": 0,
   "fees": 0.0008310488855590933,
   "status": "Relevé effectué",
-  "last": "2026-12-23 23:53:08 UTC",
+  "last": "2026-12-24 00:28:24 UTC",
   "checks": {
-    "tokens observés": 79,
-    "paire incomplète / KeyError": 1,
-    "signaux": 2,
-    "alerte RugCheck": 1
+    "tokens observés": 64,
+    "signaux": 0
   },
   "market": {
     "eurusd": 1.0678,
-    "sol_eur": 55.40325903727289,
-    "fee_eur": 0.0008310488855590933,
-    "slot": 485188645
+    "sol_eur": 55.44830492601611,
+    "fee_eur": 0.0009426766320471999,
+    "slot": 485198452
   }
 }
