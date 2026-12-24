@@ -1,26 +1,14 @@
 {
-  "cash": 2.19929544943171,
-  "positions": {
-    "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump": {
-      "first_quote": 7383927615,
-      "reverse_test": 2096399,
-      "entry_usdc_micro": 2139000,
-      "entry_slot": 485491987,
-      "units": 7276258624,
-      "at": 1798135698.324828,
-      "cost": 2.1170697310444133,
-      "peak": 2.1170697310444133,
-      "rent": 0.00203928,
-      "mark": null
-    }
-  },
+  "cash": 3.882018993766446,
+  "positions": {},
   "seen": {
     "5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump": 1798069988.822484,
     "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump": 1798079345.4164422,
     "8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump": 1798082470.1184914,
     "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798089239.6585765,
     "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump": 1798130539.2952092,
-    "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump": 1798135698.3248208
+    "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump": 1798135698.3248208,
+    "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump": 1798138375.7258127
   },
   "events": [
     {
@@ -112,22 +100,41 @@
       "data": {
         "message": "Achat 2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump · 2.1171 EUR dont dépôt 0.1159 · 7276258624 unités brutes"
       }
+    },
+    {
+      "runId": 26,
+      "seq": 10,
+      "stream": "action",
+      "ts": "2026-12-24T18:52:52.696355+00:00",
+      "data": {
+        "message": "Vente stop 2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump · -0.4338 EUR · 1678984 µUSDC"
+      }
+    },
+    {
+      "runId": 26,
+      "seq": 11,
+      "stream": "action",
+      "ts": "2026-12-24T18:52:55.725832+00:00",
+      "data": {
+        "message": "Achat échoué HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump"
+      }
     }
   ],
-  "cycles": 25,
-  "trades": 4,
-  "fees": 0.00964262354206599,
+  "cycles": 26,
+  "trades": 5,
+  "fees": 0.01133319658554425,
   "status": "Relevé effectué",
-  "last": "2026-12-24 18:08:18 UTC",
+  "last": "2026-12-24 18:52:55 UTC",
   "checks": {
-    "tokens observés": 83,
+    "tokens observés": 64,
     "signaux": 3,
-    "alerte RugCheck": 2
+    "concentration": 1,
+    "liquidité non verrouillée": 1
   },
   "market": {
     "eurusd": 1.0695,
-    "sol_eur": 56.849836372136515,
-    "fee_eur": 0.0011369967274427301,
-    "slot": 485491987
+    "sol_eur": 56.16521739130435,
+    "fee_eur": 0.0011289208695652174,
+    "slot": 485504272
   }
 }
