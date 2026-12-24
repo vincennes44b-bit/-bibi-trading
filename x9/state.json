@@ -1,6 +1,19 @@
 {
-  "cash": 3.882018993766446,
-  "positions": {},
+  "cash": 1.7668532904162824,
+  "positions": {
+    "8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump": {
+      "first_quote": 18357535522,
+      "reverse_test": 2089515,
+      "entry_usdc_micro": 2139000,
+      "entry_slot": 485515472,
+      "units": 18116356735,
+      "at": 1798140798.3888261,
+      "cost": 2.1151657033501636,
+      "peak": 2.1151657033501636,
+      "rent": 0.00203928,
+      "mark": null
+    }
+  },
   "seen": {
     "5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump": 1798069988.822484,
     "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump": 1798079345.4164422,
@@ -8,7 +21,8 @@
     "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798089239.6585765,
     "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump": 1798130539.2952092,
     "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump": 1798135698.3248208,
-    "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump": 1798138375.7258127
+    "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump": 1798138375.7258127,
+    "8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump": 1798140798.3888197
   },
   "events": [
     {
@@ -118,23 +132,31 @@
       "data": {
         "message": "Achat échoué HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump"
       }
+    },
+    {
+      "runId": 27,
+      "seq": 12,
+      "stream": "action",
+      "ts": "2026-12-24T19:33:18.388848+00:00",
+      "data": {
+        "message": "Achat 8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump · 2.1152 EUR dont dépôt 0.1142 · 18116356735 unités brutes"
+      }
     }
   ],
-  "cycles": 26,
+  "cycles": 27,
   "trades": 5,
-  "fees": 0.01133319658554425,
+  "fees": 0.012304749540195958,
   "status": "Relevé effectué",
-  "last": "2026-12-24 18:52:55 UTC",
+  "last": "2026-12-24 19:33:18 UTC",
   "checks": {
     "tokens observés": 64,
-    "signaux": 3,
-    "concentration": 1,
+    "signaux": 2,
     "liquidité non verrouillée": 1
   },
   "market": {
     "eurusd": 1.0695,
-    "sol_eur": 56.16521739130435,
-    "fee_eur": 0.0011289208695652174,
-    "slot": 485504272
+    "sol_eur": 55.99728845254793,
+    "fee_eur": 0.0009715529546517065,
+    "slot": 485515472
   }
 }
