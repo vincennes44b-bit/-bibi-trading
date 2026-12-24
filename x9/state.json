@@ -1,10 +1,24 @@
 {
-  "cash": 6.288843434222981,
-  "positions": {},
+  "cash": 4.175113871760722,
+  "positions": {
+    "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": {
+      "first_quote": 1615014603,
+      "reverse_test": 2099385,
+      "entry_usdc_micro": 2135600,
+      "entry_slot": 485277733,
+      "units": 1606939529,
+      "at": 1798089239.658582,
+      "cost": 2.1137295624622587,
+      "peak": 2.1137295624622587,
+      "rent": 0.00203928,
+      "mark": null
+    }
+  },
   "seen": {
     "5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump": 1798069988.822484,
     "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump": 1798079345.4164422,
-    "8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump": 1798082470.1184914
+    "8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump": 1798082470.1184914,
+    "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798089239.6585765
   },
   "events": [
     {
@@ -51,22 +65,33 @@
       "data": {
         "message": "Achat échoué 8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump"
       }
+    },
+    {
+      "runId": 10,
+      "seq": 5,
+      "stream": "action",
+      "ts": "2026-12-24T05:13:59.658602+00:00",
+      "data": {
+        "message": "Achat 4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump · 2.1137 EUR dont dépôt 0.1130 · 1606939529 unités brutes"
+      }
     }
   ],
-  "cycles": 9,
+  "cycles": 10,
   "trades": 2,
-  "fees": 0.004708361521539615,
+  "fees": 0.005409330794062559,
   "status": "Relevé effectué",
-  "last": "2026-12-24 04:15:25 UTC",
+  "last": "2026-12-24 05:13:59 UTC",
   "checks": {
-    "tokens observés": 71,
-    "signaux": 1,
+    "tokens observés": 49,
+    "paire incomplète / KeyError": 1,
+    "signaux": 4,
+    "concentration": 1,
     "alerte RugCheck": 1
   },
   "market": {
     "eurusd": 1.0678,
-    "sol_eur": 55.328525941187486,
-    "fee_eur": 0.0011121033714178684,
-    "slot": 485261454
+    "sol_eur": 55.42573515639632,
+    "fee_eur": 0.0007009692725229443,
+    "slot": 485277733
   }
 }
