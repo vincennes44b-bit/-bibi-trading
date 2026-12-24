@@ -11,7 +11,7 @@
       "cost": 2.1137295624622587,
       "peak": 2.258578446733471,
       "rent": 0.00203928,
-      "mark": 2.258578446733471
+      "mark": 1.8943288899419366
     }
   },
   "seen": {
@@ -76,21 +76,19 @@
       }
     }
   ],
-  "cycles": 11,
+  "cycles": 12,
   "trades": 2,
   "fees": 0.005409330794062559,
   "status": "Relevé effectué",
-  "last": "2026-12-24 06:07:54 UTC",
+  "last": "2026-12-24 07:08:17 UTC",
   "checks": {
-    "tokens observés": 78,
-    "signaux": 3,
-    "concentration": 1,
-    "alerte RugCheck": 2
+    "tokens observés": 77,
+    "signaux": 0
   },
   "market": {
     "eurusd": 1.0678,
-    "sol_eur": 55.70050571268027,
-    "fee_eur": 0.019160639762127736,
-    "slot": 485292719
+    "sol_eur": 55.82131485296872,
+    "fee_eur": 0.0011164262970593745,
+    "slot": 485309551
   }
 }
