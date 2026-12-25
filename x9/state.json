@@ -9,13 +9,12 @@
       "units": 3181244221,
       "at": 1798166696.1639147,
       "cost": 1.2506517868948108,
-      "peak": 1.2506517868948108,
+      "peak": 1.778089678130248,
       "rent": 0.00203928,
-      "mark": null
+      "mark": 1.778089678130248
     }
   },
   "seen": {
-    "8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump": 1798082470.1184914,
     "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798089239.6585765,
     "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump": 1798130539.2952092,
     "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump": 1798135698.3248208,
@@ -199,20 +198,19 @@
       }
     }
   ],
-  "cycles": 37,
+  "cycles": 38,
   "trades": 7,
   "fees": 0.017076988738325923,
   "status": "Relevé effectué",
-  "last": "2026-12-25 02:44:56 UTC",
+  "last": "2026-12-25 03:34:15 UTC",
   "checks": {
-    "tokens observés": 65,
-    "signaux": 2,
-    "alerte RugCheck": 1
+    "tokens observés": 57,
+    "signaux": 2
   },
   "market": {
     "eurusd": 1.0695,
-    "sol_eur": 57.52407667134175,
-    "fee_eur": 0.0010953734679756896,
-    "slot": 485635214
+    "sol_eur": 57.24104721832632,
+    "fee_eur": 0.005776136833754091,
+    "slot": 485648996
   }
 }
