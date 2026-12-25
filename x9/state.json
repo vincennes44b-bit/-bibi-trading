@@ -2,7 +2,6 @@
   "cash": 2.3296883996463897,
   "positions": {},
   "seen": {
-    "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump": 1798135698.3248208,
     "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump": 1798138375.7258127,
     "8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump": 1798140798.3888197,
     "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": 1798147901.7854226,
@@ -192,20 +191,20 @@
       }
     }
   ],
-  "cycles": 56,
+  "cycles": 57,
   "trades": 8,
   "fees": 0.017918296040803715,
   "status": "Relevé effectué",
-  "last": "2026-12-25 18:00:38 UTC",
+  "last": "2026-12-25 18:44:29 UTC",
   "checks": {
-    "tokens observés": 62,
+    "tokens observés": 72,
     "signaux": 1,
     "alerte RugCheck": 1
   },
   "market": {
     "eurusd": 1.0695,
-    "sol_eur": 56.89714820009351,
-    "fee_eur": 0.0011028374235624123,
-    "slot": 485889405
+    "sol_eur": 57.11659654043946,
+    "fee_eur": 0.0008567489481065918,
+    "slot": 485901601
   }
 }
