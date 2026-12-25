@@ -1,6 +1,6 @@
 # Bibi V2 · 6 portefeuilles fictifs
 
-**25/12/2026 à 16h26 · Paris**   /   Cycle 66   /   Départ le 23/12 à 01h12
+**25/12/2026 à 17h23 · Paris**   /   Cycle 67   /   Départ le 23/12 à 01h12
 
 ![Valeur totale et évolution des six stratégies](performance.svg)
 
@@ -10,47 +10,47 @@
 
 | Stratégie | Valeur | Gain net | Position |
 |:---|---:|---:|:---|
-| **Original** | 9,0395 € | +0,0395 € | DOGE |
+| **Original** | 9,0347 € | +0,0347 € | DOGE |
 | **Momentum** | 8,8290 € | -0,1710 € | Euros |
 | **Rebond** | 9,0572 € | +0,0572 € | Euros |
-| **Flow** | 9,0990 € | +0,0990 € | Euros |
-| **Fusion** | 8,9623 € | -0,0377 € | ETH |
-| **Bitcoin** | 9,2777 € | +0,2777 € | BTC |
+| **Flow** | 9,0825 € | +0,0825 € | ETH |
+| **Fusion** | 8,9718 € | -0,0282 € | Euros |
+| **Bitcoin** | 9,2808 € | +0,2808 € | BTC |
 
 ## Décisions du dernier cycle
 
 - **Original** · Conservation · Seuils de sortie non atteints
 - **Momentum** · Attente · Aucun signal confirmé
 - **Rebond** · Attente · Aucun signal confirmé
-- **Flow** · Attente · Aucun signal confirmé
-- **Fusion** · Conservation · Seuils de sortie non atteints
+- **Flow** · Achat · ETH/EUR
+- **Fusion** · Vente · Durée de 6 h
 - **Bitcoin** · Conservation · Référence BTC sans stop
 
 ## Risque et résultats
 
 | Stratégie | Rendement | Écart BTC¹ | Repli max. | Ventes |
 |:---|---:|---:|---:|---:|
-| Original | +0,44 % | -2,65 | 1,90 % | 3 |
-| Momentum | -1,90 % | -4,99 | 2,62 % | 6 |
-| Rebond | +0,64 % | -2,45 | 0,37 % | 1 |
-| Flow | +1,10 % | -1,99 | 1,07 % | 6 |
-| Fusion | -0,42 % | -3,50 | 1,62 % | 3 |
-| Bitcoin | +3,09 % | — | 3,07 % | 0 |
+| Original | +0,39 % | -2,73 | 1,90 % | 3 |
+| Momentum | -1,90 % | -5,02 | 2,62 % | 6 |
+| Rebond | +0,64 % | -2,48 | 0,37 % | 1 |
+| Flow | +0,92 % | -2,20 | 1,07 % | 6 |
+| Fusion | -0,31 % | -3,43 | 1,62 % | 4 |
+| Bitcoin | +3,12 % | — | 3,07 % | 0 |
 
 ¹ Écart de rendement en points de pourcentage. Le repli maximal mesure la plus forte baisse depuis un sommet observé. Les courbes identiques se superposent.
 
 ## Signaux
 
-395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 22,2 s
+395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 22,8 s
 
 | Paire | Prévision 6 h² | Carnet³ | Achats³ | Signaux |
 |:---|---:|---:|---:|:---|
-| BTC/EUR | +0,41 % | 68,0 % | 35,1 % | — |
-| ETH/EUR | — | 68,3 % | 44,2 % | — |
-| SOL/EUR | +0,03 % | 40,6 % | 39,3 % | — |
-| XRP/EUR | +0,32 % | 39,0 % | 16,5 % | — |
-| SUI/EUR | — | 32,2 % | 76,0 % | — |
-| ADA/EUR | +0,52 % | 49,8 % | 33,7 % | — |
+| BTC/EUR | -0,19 % | 31,7 % | 78,7 % | — |
+| ETH/EUR | — | 60,5 % | 65,1 % | Flow |
+| SOL/EUR | +0,48 % | 69,2 % | 31,5 % | — |
+| XRP/EUR | -0,13 % | 31,5 % | 98,9 % | — |
+| SUI/EUR | +0,49 % | 22,8 % | 99,5 % | — |
+| ADA/EUR | — | 49,8 % | 23,2 % | — |
 
 ² Prévision brute du modèle après validation historique. Un tiret indique une prévision indisponible ou filtrée.
 
@@ -58,6 +58,8 @@
 
 ## 12 dernières opérations simulées
 
+- 25/12 à 17h23 · **Flow** · Achat ETH/EUR · 4,5495 €
+- 25/12 à 17h23 · **Fusion** · Vente ETH/EUR · 4,4480 € · résultat -0,0757 €
 - 25/12 à 15h28 · **Momentum** · Vente PEPE/EUR · 4,4280 € · résultat +0,0270 €
 - 25/12 à 14h37 · **Flow** · Vente SOL/EUR · 4,5306 € · résultat -0,0377 €
 - 25/12 à 10h29 · **Fusion** · Achat ETH/EUR · 4,5237 €
@@ -68,8 +70,6 @@
 - 25/12 à 03h15 · **Flow** · Vente BTC/EUR · 4,6143 € · résultat +0,0925 €
 - 25/12 à 00h22 · **Momentum** · Achat HYPE/EUR · 4,3937 €
 - 24/12 à 22h46 · **Fusion** · Achat BTC/EUR · 4,4917 €
-- 24/12 à 20h51 · **Original** · Achat DOGE/EUR · 4,4944 €
-- 24/12 à 20h51 · **Flow** · Achat BTC/EUR · 4,5218 €
 
 Mise à jour prévue toutes les 30 minutes. Actualiser la page et vérifier l’heure du dernier cycle. Les seuils de sortie sont contrôlés à chaque passage uniquement.
 
