@@ -1,6 +1,6 @@
 # Bibi V2 · 6 portefeuilles fictifs
 
-**25/12/2026 à 03h15 · Paris**   /   Cycle 53   /   Départ le 23/12 à 01h12
+**25/12/2026 à 04h00 · Paris**   /   Cycle 54   /   Départ le 23/12 à 01h12
 
 ![Valeur totale et évolution des six stratégies](performance.svg)
 
@@ -10,19 +10,19 @@
 
 | Stratégie | Valeur | Gain net | Position |
 |:---|---:|---:|:---|
-| **Original** | 9,0541 € | +0,0541 € | DOGE |
-| **Momentum** | 8,7802 € | -0,2198 € | HYPE |
+| **Original** | 9,0308 € | +0,0308 € | DOGE |
+| **Momentum** | 8,7858 € | -0,2142 € | HYPE |
 | **Rebond** | 9,0572 € | +0,0572 € | Euros |
 | **Flow** | 9,1366 € | +0,1366 € | Euros |
-| **Fusion** | 9,0591 € | +0,0591 € | BTC |
-| **Bitcoin** | 9,2965 € | +0,2965 € | BTC |
+| **Fusion** | 9,0413 € | +0,0413 € | BTC |
+| **Bitcoin** | 9,2601 € | +0,2601 € | BTC |
 
 ## Décisions du dernier cycle
 
 - **Original** · Conservation · Seuils de sortie non atteints
 - **Momentum** · Conservation · Seuils de sortie non atteints
-- **Rebond** · Attente · Aucun signal confirmé
-- **Flow** · Vente · Durée de 6 h
+- **Rebond** · Attente · Données insuffisantes
+- **Flow** · Attente · Données insuffisantes
 - **Fusion** · Conservation · Seuils de sortie non atteints
 - **Bitcoin** · Conservation · Référence BTC sans stop
 
@@ -30,27 +30,27 @@
 
 | Stratégie | Rendement | Écart BTC¹ | Repli max. | Ventes |
 |:---|---:|---:|---:|---:|
-| Original | +0,60 % | -2,69 | 1,90 % | 3 |
-| Momentum | -2,44 % | -5,74 | 2,62 % | 4 |
-| Rebond | +0,64 % | -2,66 | 0,37 % | 1 |
-| Flow | +1,52 % | -1,78 | 1,07 % | 5 |
-| Fusion | +0,66 % | -2,64 | 1,55 % | 2 |
-| Bitcoin | +3,29 % | — | 3,07 % | 0 |
+| Original | +0,34 % | -2,55 | 1,90 % | 3 |
+| Momentum | -2,38 % | -5,27 | 2,62 % | 4 |
+| Rebond | +0,64 % | -2,26 | 0,37 % | 1 |
+| Flow | +1,52 % | -1,37 | 1,07 % | 5 |
+| Fusion | +0,46 % | -2,43 | 1,55 % | 2 |
+| Bitcoin | +2,89 % | — | 3,07 % | 0 |
 
 ¹ Écart de rendement en points de pourcentage. Le repli maximal mesure la plus forte baisse depuis un sommet observé. Les courbes identiques se superposent.
 
 ## Signaux
 
-395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 23,5 s
+395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 20,8 s
 
 | Paire | Prévision 6 h² | Carnet³ | Achats³ | Signaux |
 |:---|---:|---:|---:|:---|
-| BTC/EUR | -1,19 % | 17,3 % | 55,7 % | — |
-| ETH/EUR | — | 23,1 % | 67,5 % | — |
-| SOL/EUR | -0,61 % | 49,9 % | 53,6 % | — |
-| XRP/EUR | -1,38 % | 49,9 % | 5,9 % | — |
-| ADA/EUR | +0,50 % | 49,8 % | 92,9 % | — |
-| HYPE/EUR | -0,08 % | 57,0 % | 94,1 % | — |
+| BTC/EUR | -1,19 % | 16,1 % | 15,2 % | Écarté |
+| ETH/EUR | — | 76,8 % | 33,5 % | Écarté |
+| SOL/EUR | -0,61 % | 19,1 % | 38,9 % | Écarté |
+| XRP/EUR | -1,38 % | 30,6 % | 33,7 % | Écarté |
+| ADA/EUR | +0,50 % | 49,8 % | — | Écarté |
+| HYPE/EUR | -0,08 % | 76,1 % | 98,5 % | Écarté |
 
 ² Prévision brute du modèle après validation historique. Un tiret indique une prévision indisponible ou filtrée.
 
