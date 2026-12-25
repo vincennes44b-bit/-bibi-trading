@@ -1,9 +1,9 @@
 {
   "mode": "PAPER_ONLY",
   "version": 2,
-  "cycles": 71,
+  "cycles": 72,
   "started": 1797984725103,
-  "last": 1798228139355,
+  "last": 1798231555403,
   "history": [
     [
       1797984725102,
@@ -652,18 +652,22 @@
       9.084184,
       8.971777,
       9.290295
+    ],
+    [
+      1798231555403,
+      9.011367,
+      8.828995,
+      9.057174,
+      9.081596,
+      8.971777,
+      9.27933
     ]
   ],
   "wallets": {
     "Original": {
       "mode": "PAPER_ONLY",
-      "cash": 4.494437698021514,
-      "position": {
-        "symbol": "DOGE/EUR",
-        "qty": 97.326,
-        "paid": 4.494435656640929,
-        "opened": 1798141887153
-      },
+      "cash": 9.011366871157755,
+      "position": null,
       "peak": 9.139595880720194,
       "halted": false,
       "last_signal_candle": 499483,
@@ -720,14 +724,22 @@
           "utc_ms": 1798141887153,
           "qty": 97.326,
           "cost": 4.494435656640929
+        },
+        {
+          "side": "SELL_PAPER",
+          "symbol": "DOGE/EUR",
+          "utc_ms": 1798231555403,
+          "received": 4.51692917313624,
+          "pnl": 0.022493516495310395,
+          "reason": "time-exit"
         }
       ],
       "summary": {},
-      "equity": 9.027887481300464,
+      "equity": 9.011366871157755,
       "max_dd": 0.01902749748168797,
-      "action": "Conservation",
-      "reason": "Seuils de sortie non atteints",
-      "marked": 1798228139355
+      "action": "Vente",
+      "reason": "time-exit",
+      "marked": 1798231555403
     },
     "Momentum": {
       "mode": "PAPER_ONLY",
@@ -834,7 +846,7 @@
       "max_dd": 0.026196005977674464,
       "action": "Attente",
       "reason": "Aucun signal confirm\u00e9",
-      "marked": 1798228139355
+      "marked": 1798231555403
     },
     "Rebond": {
       "mode": "PAPER_ONLY",
@@ -866,7 +878,7 @@
       "max_dd": 0.00367842620553005,
       "action": "Attente",
       "reason": "Aucun signal confirm\u00e9",
-      "marked": 1798228139355
+      "marked": 1798231555403
     },
     "Flow": {
       "mode": "PAPER_ONLY",
@@ -981,11 +993,11 @@
         }
       ],
       "summary": {},
-      "equity": 9.084183848418274,
+      "equity": 9.081595990339,
       "max_dd": 0.010688836892267184,
       "action": "Conservation",
       "reason": "Seuils de sortie non atteints",
-      "marked": 1798228139355
+      "marked": 1798231555403
     },
     "Fusion": {
       "mode": "PAPER_ONLY",
@@ -1062,7 +1074,7 @@
       "max_dd": 0.01619491829622155,
       "action": "Attente",
       "reason": "Aucun signal confirm\u00e9",
-      "marked": 1798228139355
+      "marked": 1798231555403
     },
     "Bitcoin": {
       "mode": "PAPER_ONLY",
@@ -1087,54 +1099,54 @@
         }
       ],
       "summary": {},
-      "equity": 9.290295078365746,
+      "equity": 9.279329748869896,
       "max_dd": 0.030714362820812857,
       "action": "Conservation",
       "reason": "R\u00e9f\u00e9rence BTC sans stop",
-      "marked": 1798228139355
+      "marked": 1798231555403
     }
   },
   "models": {
     "BTC/EUR": {
       "eligible": false,
-      "prediction": -0.0016548135129343796,
-      "validation_trades": 20,
-      "validation_mean_net": 0.007688703518561591,
-      "estimated_cost": 0.0036188559344497093
+      "prediction": -0.0024883954752659147,
+      "validation_trades": 23,
+      "validation_mean_net": 0.004052252205427369,
+      "estimated_cost": 0.003619227031826597
     },
     "ETH/EUR": {
       "eligible": false,
-      "prediction": 0.0023739234856879907,
-      "validation_trades": 32,
-      "validation_mean_net": 0.0010428293179674574,
-      "estimated_cost": 0.0036519923119240133
+      "validation_trades": 29,
+      "validation_mean_net": -0.0034173024518887153
     },
     "SOL/EUR": {
       "eligible": false,
-      "prediction": -0.0028048358214760095,
-      "validation_trades": 21,
-      "validation_mean_net": 0.0032544270666162623,
-      "estimated_cost": 0.0035266114309786905
+      "prediction": 0.00012680212462181772,
+      "validation_trades": 19,
+      "validation_mean_net": 0.002538302203050934,
+      "estimated_cost": 0.003562162921841849
     },
     "XRP/EUR": {
       "eligible": false,
-      "prediction": -0.0014492399251628187,
-      "validation_trades": 26,
-      "validation_mean_net": 0.0029167112932296964,
-      "estimated_cost": 0.003788229111928447
+      "prediction": -0.0006946767145347874,
+      "validation_trades": 21,
+      "validation_mean_net": 0.004189717604239067,
+      "estimated_cost": 0.0035256932579839084
     },
     "SUI/EUR": {
       "eligible": false,
-      "validation_trades": 25,
-      "validation_mean_net": -0.004020419618350116
+      "prediction": 0.004292130144477061,
+      "validation_trades": 20,
+      "validation_mean_net": 0.0017332515907475358,
+      "estimated_cost": 0.004660363435107485
     },
-    "ADA/EUR": {
+    "PEPE/EUR": {
       "eligible": false,
-      "validation_trades": 28,
-      "validation_mean_net": -0.0032239421458982757
+      "validation_trades": 21,
+      "validation_mean_net": -0.007097407301397877
     }
   },
-  "model_hour": 499507,
+  "model_hour": 499508,
   "archive_v1": {
     "mode": "PAPER_ONLY",
     "cash": 4.500010426192272,
@@ -1184,134 +1196,136 @@
   "errors": [],
   "quoted": 395,
   "market_count": 402,
-  "latency_s": 22.4,
+  "latency_s": 24.4,
   "signals": {
     "BTC/EUR": {
-      "ask": 46228.61,
+      "ask": 46184.76,
       "ind": {
-        "r1": 0.0019506202413561713,
-        "r3": 0.0004455076072586994,
-        "r12": -0.004139088173535699,
-        "sigma": 0.004403441303276861,
-        "rsi": 51.305032868081575,
-        "volume": 0.28340065374038315
+        "r1": -0.0006085172089315138,
+        "r3": -0.001769020315124381,
+        "r12": -0.0071713605999943475,
+        "sigma": 0.00418556575039466,
+        "rsi": 53.35768927562998,
+        "volume": 0.6730248714747473
       },
       "ml": {
         "eligible": false,
-        "prediction": -0.0016548135129343796,
-        "validation_trades": 20,
-        "validation_mean_net": 0.007688703518561591,
-        "estimated_cost": 0.0036188559344497093
+        "prediction": -0.0024883954752659147,
+        "validation_trades": 23,
+        "validation_mean_net": 0.004052252205427369,
+        "estimated_cost": 0.003619227031826597
       },
-      "buys": 0.36888803671853826,
-      "book": 0.12183289164718897,
-      "book_at": 1798228127177,
-      "votes": {}
+      "buys": 0.7097868267266343,
+      "book": 0.6706776806990926,
+      "book_at": 1798231543227,
+      "votes": {
+        "Flow": 0.19023225371286345
+      }
     },
     "ETH/EUR": {
-      "ask": 1472.89,
+      "ask": 1472.56,
       "ind": {
-        "r1": 0.0038010899182561175,
-        "r3": 0.002469471750739638,
-        "r12": 0.002831048985313833,
-        "sigma": 0.005625898473395294,
-        "rsi": 53.072768816866876,
-        "volume": 0.20628350667327464
+        "r1": 8.143432999907496e-05,
+        "r3": -0.0014364895447953607,
+        "r12": -0.0005290000542563789,
+        "sigma": 0.005345627443852225,
+        "rsi": 56.183091347878374,
+        "volume": 0.3780150141483873
       },
       "ml": {
         "eligible": false,
-        "prediction": 0.0023739234856879907,
-        "validation_trades": 32,
-        "validation_mean_net": 0.0010428293179674574,
-        "estimated_cost": 0.0036519923119240133
+        "validation_trades": 29,
+        "validation_mean_net": -0.0034173024518887153
       },
-      "buys": 0.3637120169586187,
-      "book": 0.4989392346966347,
-      "book_at": 1798228129403,
+      "buys": 0.35768349774812913,
+      "book": 0.6829567651386714,
+      "book_at": 1798231545454,
       "votes": {}
     },
     "SOL/EUR": {
-      "ask": 56.983,
+      "ask": 56.939,
       "ind": {
-        "r1": 0.0037465041422617418,
-        "r3": 0.0011754592185828638,
-        "r12": -0.009838113580761032,
-        "sigma": 0.004683242952499715,
-        "rsi": 39.15693811886527,
-        "volume": 0.5201510907210587
+        "r1": -0.0011740791364385217,
+        "r3": -0.001384070920494751,
+        "r12": -0.013243542690949406,
+        "sigma": 0.004499140742602746,
+        "rsi": 46.16552850395439,
+        "volume": 0.6181036149340761
       },
       "ml": {
         "eligible": false,
-        "prediction": -0.0028048358214760095,
-        "validation_trades": 21,
-        "validation_mean_net": 0.0032544270666162623,
-        "estimated_cost": 0.0035266114309786905
+        "prediction": 0.00012680212462181772,
+        "validation_trades": 19,
+        "validation_mean_net": 0.002538302203050934,
+        "estimated_cost": 0.003562162921841849
       },
-      "buys": 0.7751115387139231,
-      "book": 0.26951265234215915,
-      "book_at": 1798228131558,
+      "buys": 0.5893203265350758,
+      "book": 0.592007355049737,
+      "book_at": 1798231547667,
       "votes": {}
     },
     "XRP/EUR": {
-      "ask": 0.7615,
+      "ask": 0.7611,
       "ind": {
-        "r1": 0.006608511763150915,
-        "r3": 0.005943732664113188,
-        "r12": -0.003010865296504739,
-        "sigma": 0.005686365544360787,
-        "rsi": 49.112165630514596,
-        "volume": 1.3234314288107796
+        "r1": -0.0003939075630252642,
+        "r3": 0.0013152702880441236,
+        "r12": -0.005356676247713632,
+        "sigma": 0.00549881726703346,
+        "rsi": 54.4838088527316,
+        "volume": 0.7612593486699912
       },
       "ml": {
         "eligible": false,
-        "prediction": -0.0014492399251628187,
-        "validation_trades": 26,
-        "validation_mean_net": 0.0029167112932296964,
-        "estimated_cost": 0.003788229111928447
+        "prediction": -0.0006946767145347874,
+        "validation_trades": 21,
+        "validation_mean_net": 0.004189717604239067,
+        "estimated_cost": 0.0035256932579839084
       },
-      "buys": 0.9720010090423552,
-      "book": 0.41784413178869345,
-      "book_at": 1798228133758,
+      "buys": 0.2107919315179227,
+      "book": 0.5594986574764765,
+      "book_at": 1798231549823,
       "votes": {}
     },
     "SUI/EUR": {
-      "ask": 0.5442,
+      "ask": 0.5425,
       "ind": {
-        "r1": 0.0033191960169647317,
-        "r3": -0.0011015237745546358,
-        "r12": -0.009827115559599586,
-        "sigma": 0.005474362787442386,
-        "rsi": 46.539951778609115,
-        "volume": 0.05612939237914125
+        "r1": -0.002756846167983884,
+        "r3": -0.005498533724340171,
+        "r12": -0.018983908877237554,
+        "sigma": 0.005423765090170096,
+        "rsi": 48.08614277387081,
+        "volume": 0.03324265283386166
       },
       "ml": {
         "eligible": false,
-        "validation_trades": 25,
-        "validation_mean_net": -0.004020419618350116
+        "prediction": 0.004292130144477061,
+        "validation_trades": 20,
+        "validation_mean_net": 0.0017332515907475358,
+        "estimated_cost": 0.004660363435107485
       },
-      "buys": 0.18492230733847417,
-      "book": 0.391369897842286,
-      "book_at": 1798228135992,
+      "buys": 0.5741163566723169,
+      "book": 0.49925037930051275,
+      "book_at": 1798231552011,
       "votes": {}
     },
-    "ADA/EUR": {
-      "ask": 0.12077,
+    "PEPE/EUR": {
+      "ask": 3.6394e-06,
       "ind": {
-        "r1": 0.0034825870646766344,
-        "r3": -0.0006606110652352948,
-        "r12": -0.016976687515230293,
-        "sigma": 0.005547114209712802,
-        "rsi": 38.194452180672286,
-        "volume": 0.5983804344173931
+        "r1": -0.0004931912211962874,
+        "r3": -0.004040734976929694,
+        "r12": -0.006725480585961008,
+        "sigma": 0.007492931863514647,
+        "rsi": 53.3891104584255,
+        "volume": 0.7435484972317293
       },
       "ml": {
         "eligible": false,
-        "validation_trades": 28,
-        "validation_mean_net": -0.0032239421458982757
+        "validation_trades": 21,
+        "validation_mean_net": -0.007097407301397877
       },
-      "buys": 0.9998012794879881,
-      "book": 0.44075403124598594,
-      "book_at": 1798228138210,
+      "buys": 0.06692206531442194,
+      "book": 0.4972234403916051,
+      "book_at": 1798231554223,
       "votes": {}
     }
   }
