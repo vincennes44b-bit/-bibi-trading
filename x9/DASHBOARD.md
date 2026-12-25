@@ -1,21 +1,23 @@
 # Bibi X9 · Solana
-**Simulation uniquement** · départ 9 € · 2026-12-25 00:58:07 UTC
+**Simulation uniquement** · départ 9 € · 2026-12-25 01:55:00 UTC
 
 | Capital estimé | Liquidités | Positions | Ventes | Passages |
 |---:|---:|---:|---:|---:|
-| 1.8982 € | 1.8982 € | 0 | 6 | 35 |
+| en attente de devis | 0.2500 € | 1 | 6 | 36 |
 
 Relevé effectué
 
-Frais réseau simulés cumulés 0.01419 €
+Frais réseau simulés cumulés 0.01489 €
 
 ## Dernier contrôle
-- tokens observés · 85
-- signaux · 0
+- tokens observés · 73
+- signaux · 1
 
 ## Positions
+- 3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump · 9510674434 unités brutes
 
 ## Journal fictif
+- 2026-12-25T01:55:00 UTC · Achat 3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump · 1.6482 EUR dont dépôt 0.1171 · 9510674434 unités brutes
 - 2026-12-24T22:10:55 UTC · Achat échoué 6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump
 - 2026-12-24T21:31:41 UTC · Achat échoué Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump
 - 2026-12-24T20:19:04 UTC · Vente stop 8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump · -1.9827 EUR · 20543 µUSDC
@@ -27,6 +29,5 @@ Frais réseau simulés cumulés 0.01419 €
 - 2026-12-24T16:42:19 UTC · Achat 4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump · 2.1180 EUR dont dépôt 0.1173 · 14978012742 unités brutes
 - 2026-12-24T09:57:39 UTC · Vente durée 4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump · +0.0130 EUR · 2149210 µUSDC
 - 2026-12-24T05:13:59 UTC · Achat 4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump · 2.1137 EUR dont dépôt 0.1130 · 1606939529 unités brutes
-- 2026-12-24T03:21:10 UTC · Achat échoué 8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump
 
 [Méthode](README.md) · [Données](state.json)
