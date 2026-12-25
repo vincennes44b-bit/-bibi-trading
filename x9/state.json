@@ -1,21 +1,20 @@
 {
-  "cash": 0.2500006781017423,
+  "cash": 0.25000067450379926,
   "positions": {
-    "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump": {
-      "first_quote": 9558466768,
-      "reverse_test": 1601036,
-      "entry_usdc_micro": 1636756,
-      "entry_slot": 485621354,
-      "units": 9510674434,
-      "at": 1798163700.141988,
-      "cost": 1.6482029631401593,
-      "peak": 1.6482029631401593,
+    "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump": {
+      "first_quote": 3201169523,
+      "reverse_test": 1186894,
+      "entry_usdc_micro": 1210940,
+      "entry_slot": 485635214,
+      "units": 3181244221,
+      "at": 1798166696.1639147,
+      "cost": 1.2506517868948108,
+      "peak": 1.2506517868948108,
       "rent": 0.00203928,
       "mark": null
     }
   },
   "seen": {
-    "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump": 1798079345.4164422,
     "8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump": 1798082470.1184914,
     "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798089239.6585765,
     "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump": 1798130539.2952092,
@@ -24,7 +23,8 @@
     "8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump": 1798140798.3888197,
     "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": 1798147901.7854226,
     "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump": 1798150255.455177,
-    "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump": 1798163700.1419837
+    "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump": 1798163700.1419837,
+    "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump": 1798166696.1639094
   },
   "events": [
     {
@@ -179,21 +179,40 @@
       "data": {
         "message": "Achat 3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump · 1.6482 EUR dont dépôt 0.1171 · 9510674434 unités brutes"
       }
+    },
+    {
+      "runId": 37,
+      "seq": 17,
+      "stream": "action",
+      "ts": "2026-12-25T02:44:52.989681+00:00",
+      "data": {
+        "message": "Vente stop 3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump · -0.3976 EUR · 1213283 µUSDC"
+      }
+    },
+    {
+      "runId": 37,
+      "seq": 18,
+      "stream": "action",
+      "ts": "2026-12-25T02:44:56.163932+00:00",
+      "data": {
+        "message": "Achat 2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump · 1.2507 EUR dont dépôt 0.1173 · 3181244221 unités brutes"
+      }
     }
   ],
-  "cycles": 36,
-  "trades": 6,
-  "fees": 0.014886241802374545,
+  "cycles": 37,
+  "trades": 7,
+  "fees": 0.017076988738325923,
   "status": "Relevé effectué",
-  "last": "2026-12-25 01:55:00 UTC",
+  "last": "2026-12-25 02:44:56 UTC",
   "checks": {
-    "tokens observés": 73,
-    "signaux": 1
+    "tokens observés": 65,
+    "signaux": 2,
+    "alerte RugCheck": 1
   },
   "market": {
     "eurusd": 1.0695,
-    "sol_eur": 57.428517999064994,
-    "fee_eur": 0.0006964930662926602,
-    "slot": 485621354
+    "sol_eur": 57.52407667134175,
+    "fee_eur": 0.0010953734679756896,
+    "slot": 485635214
   }
 }
