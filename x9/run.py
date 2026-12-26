@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode
 
-SRC=json.loads(Path('sources.json').read_text())
+SRC=json.loads(Path(__file__).with_name('sources.json').read_text())
 BPS=SRC['pumpdotfun-sdk']['bps']
 TRAIL=dict(zip(SRC['freqtrade']['trail'],[.12,.15]))
 SOL='So11111111111111111111111111111111111111112'
@@ -234,3 +234,4 @@ if __name__=='__main__':
     s['checks']=dict(stats)
     s['last']=utc().strftime('%Y-%m-%d %H:%M:%S UTC')
     save(s)
+
