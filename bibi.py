@@ -264,20 +264,6 @@ def offline(data_dir, engine):
     print(json.dumps({"mode":engine,"forecasts":result},indent=2,allow_nan=False))
 
 if __name__=="__main__":
-    cli=argparse.ArgumentParser()
-    cli.add_argument("--offline-data",type=Path)
-    cli.add_argument("--engine",choices=("freqai","offline-test"),default="freqai")
-    cli.add_argument("--state",type=Path,default=ROOT/"state.json")
-    cli.add_argument("--option", nargs=5, type=float, metavar=("SPOT","STRIKE","DAYS","IV","RATE"),
-                     help="Call européen : cours, strike, jours, volatilité et taux décimaux")
-    cli.add_argument("--premium", type=float, default=None, help="Prime par unité, pour les scénarios")
-    args=cli.parse_args()
-    if args.option:
-        from bibi_x10 import option_report
-        print(json.dumps(option_report(*args.option, premium=args.premium), indent=2, allow_nan=False))
-    elif args.offline_data: offline(args.offline_data,args.engine)
-    elif args.engine!="freqai": cli.error("Offline surrogate prohibited for scheduled execution")
-    else:
-        from bibi_x10 import run
-        run(args.state)
-
+    # The paper functions above are retained for historical verification only.
+    from terminal_app import main
+    main()
