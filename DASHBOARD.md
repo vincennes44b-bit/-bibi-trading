@@ -1,6 +1,6 @@
 # Bibi V2 · 6 portefeuilles fictifs
 
-**26/12/2026 à 03h02 · Paris**   /   Cycle 78   /   Départ le 23/12 à 01h12
+**26/12/2026 à 03h54 · Paris**   /   Cycle 79   /   Départ le 23/12 à 01h12
 
 ![Valeur totale et évolution des six stratégies](performance.svg)
 
@@ -13,16 +13,16 @@
 | **Original** | 9,0114 € | +0,0114 € | Euros |
 | **Momentum** | 8,8290 € | -0,1710 € | Euros |
 | **Rebond** | 9,0572 € | +0,0572 € | Euros |
-| **Flow** | 9,1109 € | +0,1109 € | LINK |
+| **Flow** | 9,0974 € | +0,0974 € | LINK |
 | **Fusion** | 8,9718 € | -0,0282 € | Euros |
-| **Bitcoin** | 9,3692 € | +0,3692 € | BTC |
+| **Bitcoin** | 9,3015 € | +0,3015 € | BTC |
 
 ## Décisions du dernier cycle
 
-- **Original** · Attente · Aucun signal confirmé
+- **Original** · Attente · Prochaine clôture horaire
 - **Momentum** · Attente · Aucun signal confirmé
 - **Rebond** · Attente · Aucun signal confirmé
-- **Flow** · Achat · LINK/EUR
+- **Flow** · Conservation · Seuils de sortie non atteints
 - **Fusion** · Attente · Aucun signal confirmé
 - **Bitcoin** · Conservation · Référence BTC sans stop
 
@@ -30,12 +30,12 @@
 
 | Stratégie | Rendement | Écart BTC¹ | Repli max. | Ventes |
 |:---|---:|---:|---:|---:|
-| Original | +0,13 % | -3,98 | 1,90 % | 4 |
-| Momentum | -1,90 % | -6,00 | 2,62 % | 6 |
-| Rebond | +0,64 % | -3,47 | 0,37 % | 1 |
-| Flow | +1,23 % | -2,87 | 1,07 % | 7 |
-| Fusion | -0,31 % | -4,42 | 1,62 % | 4 |
-| Bitcoin | +4,10 % | — | 3,07 % | 0 |
+| Original | +0,13 % | -3,22 | 1,90 % | 4 |
+| Momentum | -1,90 % | -5,25 | 2,62 % | 6 |
+| Rebond | +0,64 % | -2,71 | 0,37 % | 1 |
+| Flow | +1,08 % | -2,27 | 1,07 % | 7 |
+| Fusion | -0,31 % | -3,66 | 1,62 % | 4 |
+| Bitcoin | +3,35 % | — | 3,07 % | 0 |
 
 ¹ Écart de rendement en points de pourcentage. Le repli maximal mesure la plus forte baisse depuis un sommet observé. Les courbes identiques se superposent.
 
@@ -45,12 +45,12 @@
 
 | Paire | Prévision 6 h² | Carnet³ | Achats³ | Signaux |
 |:---|---:|---:|---:|:---|
-| BTC/EUR | +0,14 % | 99,5 % | 46,4 % | — |
-| SOL/EUR | — | 29,4 % | 6,5 % | — |
-| XRP/EUR | -0,26 % | 22,0 % | 100,0 % | — |
-| SUI/EUR | +0,45 % | 49,7 % | — | — |
-| LINK/EUR | — | 70,9 % | 99,2 % | Flow |
-| NEAR/EUR | — | 33,3 % | 0,0 % | — |
+| SOL/EUR | — | 1,4 % | 1,4 % | — |
+| XRP/EUR | -0,26 % | 30,5 % | 48,3 % | — |
+| SUI/EUR | +0,45 % | 51,3 % | 2,4 % | — |
+| LINK/EUR | — | 6,7 % | 2,9 % | — |
+| ADA/EUR | — | 36,9 % | 2,0 % | Écarté |
+| STRK/EUR | +0,03 % | 51,5 % | 0,0 % | Écarté |
 
 ² Prévision brute du modèle après validation historique. Un tiret indique une prévision indisponible ou filtrée.
 
