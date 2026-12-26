@@ -1,6 +1,6 @@
 # Bibi V2 · 6 portefeuilles fictifs
 
-**26/12/2026 à 05h54 · Paris**   /   Cycle 81   /   Départ le 23/12 à 01h12
+**26/12/2026 à 06h49 · Paris**   /   Cycle 82   /   Départ le 23/12 à 01h12
 
 ![Valeur totale et évolution des six stratégies](performance.svg)
 
@@ -15,7 +15,7 @@
 | **Rebond** | 9,0572 € | +0,0572 € | Euros |
 | **Flow** | 9,0225 € | +0,0225 € | LINK |
 | **Fusion** | 8,9718 € | -0,0282 € | Euros |
-| **Bitcoin** | 9,1881 € | +0,1881 € | BTC |
+| **Bitcoin** | 9,2099 € | +0,2099 € | BTC |
 
 ## Décisions du dernier cycle
 
@@ -30,27 +30,27 @@
 
 | Stratégie | Rendement | Écart BTC¹ | Repli max. | Ventes |
 |:---|---:|---:|---:|---:|
-| Original | +0,13 % | -1,96 | 1,90 % | 4 |
-| Momentum | -1,90 % | -3,99 | 2,62 % | 6 |
-| Rebond | +0,64 % | -1,46 | 0,37 % | 1 |
-| Flow | +0,25 % | -1,84 | 1,55 % | 7 |
-| Fusion | -0,31 % | -2,40 | 1,62 % | 4 |
-| Bitcoin | +2,09 % | — | 3,16 % | 0 |
+| Original | +0,13 % | -2,21 | 1,90 % | 4 |
+| Momentum | -1,90 % | -4,23 | 2,62 % | 6 |
+| Rebond | +0,64 % | -1,70 | 0,37 % | 1 |
+| Flow | +0,25 % | -2,08 | 1,55 % | 7 |
+| Fusion | -0,31 % | -2,65 | 1,62 % | 4 |
+| Bitcoin | +2,33 % | — | 3,16 % | 0 |
 
 ¹ Écart de rendement en points de pourcentage. Le repli maximal mesure la plus forte baisse depuis un sommet observé. Les courbes identiques se superposent.
 
 ## Signaux
 
-395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 23,7 s
+395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 23,3 s
 
 | Paire | Prévision 6 h² | Carnet³ | Achats³ | Signaux |
 |:---|---:|---:|---:|:---|
-| BTC/EUR | +0,53 % | 0,6 % | 85,5 % | — |
-| ETH/EUR | — | 2,6 % | 94,6 % | — |
-| SOL/EUR | -0,98 % | 3,3 % | 57,8 % | — |
-| XRP/EUR | +0,61 % | 11,2 % | — | — |
-| SUI/EUR | +0,63 % | 8,3 % | 71,4 % | — |
-| DOGE/EUR | -0,78 % | 49,3 % | 100,0 % | — |
+| BTC/EUR | +0,29 % | 0,4 % | 68,4 % | — |
+| ETH/EUR | — | 6,0 % | 41,3 % | — |
+| SOL/EUR | -1,68 % | 1,4 % | 90,2 % | — |
+| XRP/EUR | +0,64 % | 30,5 % | 3,8 % | — |
+| SUI/EUR | -0,16 % | 17,9 % | 50,0 % | — |
+| DOGE/EUR | -1,42 % | 49,3 % | 100,0 % | — |
 
 ² Prévision brute du modèle après validation historique. Un tiret indique une prévision indisponible ou filtrée.
 
