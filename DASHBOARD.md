@@ -1,6 +1,6 @@
 # Bibi V2 · 6 portefeuilles fictifs
 
-**26/12/2026 à 01h13 · Paris**   /   Cycle 76   /   Départ le 23/12 à 01h12
+**26/12/2026 à 02h08 · Paris**   /   Cycle 77   /   Départ le 23/12 à 01h12
 
 ![Valeur totale et évolution des six stratégies](performance.svg)
 
@@ -15,7 +15,7 @@
 | **Rebond** | 9,0572 € | +0,0572 € | Euros |
 | **Flow** | 9,1295 € | +0,1295 € | Euros |
 | **Fusion** | 8,9718 € | -0,0282 € | Euros |
-| **Bitcoin** | 9,3506 € | +0,3506 € | BTC |
+| **Bitcoin** | 9,3563 € | +0,3563 € | BTC |
 
 ## Décisions du dernier cycle
 
@@ -30,27 +30,27 @@
 
 | Stratégie | Rendement | Écart BTC¹ | Repli max. | Ventes |
 |:---|---:|---:|---:|---:|
-| Original | +0,13 % | -3,77 | 1,90 % | 4 |
-| Momentum | -1,90 % | -5,80 | 2,62 % | 6 |
-| Rebond | +0,64 % | -3,26 | 0,37 % | 1 |
-| Flow | +1,44 % | -2,46 | 1,07 % | 7 |
-| Fusion | -0,31 % | -4,21 | 1,62 % | 4 |
-| Bitcoin | +3,90 % | — | 3,07 % | 0 |
+| Original | +0,13 % | -3,83 | 1,90 % | 4 |
+| Momentum | -1,90 % | -5,86 | 2,62 % | 6 |
+| Rebond | +0,64 % | -3,32 | 0,37 % | 1 |
+| Flow | +1,44 % | -2,52 | 1,07 % | 7 |
+| Fusion | -0,31 % | -4,27 | 1,62 % | 4 |
+| Bitcoin | +3,96 % | — | 3,07 % | 0 |
 
 ¹ Écart de rendement en points de pourcentage. Le repli maximal mesure la plus forte baisse depuis un sommet observé. Les courbes identiques se superposent.
 
 ## Signaux
 
-395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 22,5 s
+395 paires cotées sur 402 · 6 sélectionnées · collecte et calcul en 22,7 s
 
 | Paire | Prévision 6 h² | Carnet³ | Achats³ | Signaux |
 |:---|---:|---:|---:|:---|
-| BTC/EUR | +0,12 % | 0,9 % | 27,3 % | — |
-| ETH/EUR | -0,04 % | 12,3 % | 34,6 % | — |
-| SOL/EUR | -0,90 % | 7,5 % | 66,2 % | — |
-| XRP/EUR | -0,44 % | 16,2 % | 77,4 % | — |
-| SUI/EUR | -0,03 % | 81,9 % | 8,1 % | — |
-| LINK/EUR | — | 20,8 % | 0,2 % | — |
+| BTC/EUR | +0,09 % | 0,0 % | 90,1 % | — |
+| ETH/EUR | — | 39,3 % | 99,6 % | — |
+| SOL/EUR | — | 0,8 % | 85,1 % | — |
+| XRP/EUR | +0,05 % | 30,5 % | 42,5 % | — |
+| SUI/EUR | — | 60,3 % | 0,0 % | — |
+| LINK/EUR | — | 44,6 % | 42,9 % | — |
 
 ² Prévision brute du modèle après validation historique. Un tiret indique une prévision indisponible ou filtrée.
 
