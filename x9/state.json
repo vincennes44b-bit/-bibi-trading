@@ -204,19 +204,19 @@
       }
     }
   ],
-  "cycles": 81,
+  "cycles": 82,
   "trades": 9,
   "fees": 0.020202018125890203,
   "status": "Relevé effectué",
-  "last": "2026-12-26 11:17:21 UTC",
+  "last": "2026-12-26 11:50:56 UTC",
   "checks": {
-    "tokens observés": 63,
-    "signaux": 0
+    "tokens observés": 74,
+    "signaux": 2
   },
   "market": {
     "eurusd": 1.0695,
-    "sol_eur": 56.173819541841986,
-    "fee_eur": 0.001136958107526882,
-    "slot": 486177248
+    "sol_eur": 56.07012622720898,
+    "fee_eur": 0.0006480024488078542,
+    "slot": 486186583
   }
 }
