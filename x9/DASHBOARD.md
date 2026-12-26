@@ -1,17 +1,17 @@
 # Bibi X9 · Solana
-**Simulation uniquement** · départ 9 € · 2026-12-26 01:29:05 UTC
+**Simulation uniquement** · départ 9 € · 2026-12-26 02:17:26 UTC
 
 | Capital estimé | Liquidités | Positions | Ventes | Passages |
 |---:|---:|---:|---:|---:|
-| 1.2852 € | 1.2852 € | 0 | 9 | 67 |
+| 1.2852 € | 1.2852 € | 0 | 9 | 68 |
 
 Relevé effectué
 
 Frais réseau simulés cumulés 0.02020 €
 
 ## Dernier contrôle
-- tokens observés · 76
-- signaux · 3
+- tokens observés · 70
+- signaux · 1
 
 ## Positions
 
