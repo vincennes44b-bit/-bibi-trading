@@ -79,6 +79,17 @@ class Unified(unittest.TestCase):
         y=X.a*.01+rng.normal(size=300)*.001
         m=b.fit_freqai(X,y,BTC,"freqai")
         self.assertTrue(np.all(np.isfinite(m.predict(X.iloc[:5]))))
+    def test_solana_watch_read_only(self):
+        from x9 import run as legacy
+        def scan(state):
+            legacy.stats["tokens observés"]=2
+            return [("mint",{"pairAddress":"pool"})]
+        with patch.object(legacy,"scan",side_effect=scan), patch.object(legacy,"risk",return_value=None), patch.object(legacy,"trade") as trade:
+            out=x.solana_watch()
+            trade.assert_not_called()
+        self.assertEqual(out["risk_passed"],1)
+        self.assertEqual(out["observed"],2)
+
     def test_48_cycles(self):
         s=x.fresh()
         for i in range(48):
