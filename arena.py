@@ -107,7 +107,7 @@ def votes(x):
     return signals
 
 
-def collect(s):
+def collect(s, indicator_fn=indicators):
     pairs = b.pair_info(b.get_public("configuration/pairs"))
     first = b.get_public("tickers")
     now = b.utc_ms()
@@ -125,7 +125,7 @@ def collect(s):
         try:
             raw = b.get_public("candles/"+pair, interval=60, since=(hour-960)*H, until=hour*H-1)
             d = b.candles(raw["data"], now)
-            x["ind"] = indicators(d)
+            x["ind"] = indicator_fn(d)
             if sym not in models:
                 models[sym] = b.forecast(d, sym, q0[sym]["spread"], "freqai")
             x["ml"] = models[sym]
@@ -267,3 +267,4 @@ def run(path):
     print(md)
     if s.get("errors") or any(w["marked"]!=s["last"] for w in s["wallets"].values()):
         print("::warning::Couverture incomplète. Consulter le tableau de bord.")
+

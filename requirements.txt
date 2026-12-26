@@ -1,1 +1,2 @@
 freqtrade[freqai]==2026.11
+gs-quant==2.5.1
