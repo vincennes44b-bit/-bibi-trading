@@ -6,6 +6,9 @@ on:
     paths:
       - 'bibi.py'
       - 'arena.py'
+      - 'bibi_x10.py'
+      - 'test_x10.py'
+      - '.github/workflows/paper.yml'
       - 'dashboard.py'
       - 'test_arena.py'
       - 'requirements.txt'
@@ -34,10 +37,11 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add state.json
           if test -f DASHBOARD.md; then
-            git add DASHBOARD.md performance.svg
+            git add DASHBOARD.md
             grep -v '^!\[' DASHBOARD.md >> "$GITHUB_STEP_SUMMARY"
           fi
           if ! git diff --cached --quiet; then
             git commit -m 'Update paper simulation state'
             git push
           fi
+
