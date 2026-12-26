@@ -8,6 +8,8 @@ on:
       - 'arena.py'
       - 'bibi_x10.py'
       - 'test_x10.py'
+      - 'x9/run.py'
+      - 'x9/sources.json'
       - '.github/workflows/paper.yml'
       - 'dashboard.py'
       - 'test_arena.py'
@@ -26,12 +28,16 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
       - run: python -m unittest -v
-      - run: python bibi.py
+      - run: |
+          git pull --ff-only origin main
+          python bibi.py
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

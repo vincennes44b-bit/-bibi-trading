@@ -1,4 +1,6 @@
-# Bibi X9 · essai prospectif sur Solana
+# Bibi X9 · historique archivé
+
+**La simulation autonome X9 est arrêtée.** Son module de découverte et de contrôle RugCheck est désormais appelé en lecture seule par [Bibi X10](../README.md). Le tableau ci-dessous est historique.
 
 [Tableau de bord](DASHBOARD.md) · [Exécutions GitHub](https://github.com/vincennes44b-bit/-bibi-trading/actions/workflows/x9.yml) · [État et devis](state.json)
 
@@ -30,3 +32,4 @@ Les neuf instantanés ont été récupérés. [build.py](build.py) extrait ou v�
 | Jito searcher-examples | Pas de bundle envoyé, estimation via les pourboires publics Jito |
 
 Depuis ce dossier, Python 3.12 standard suffit. Lancer les tests avec `python3 -m unittest -v`. Pour vérifier à nouveau les neuf sources, exécuter `python3 build.py` dans une copie locale. Pour reproduire un passage, utiliser `python3 run.py` dans une copie séparée, car le programme actualise l’état présent dans le dossier. Les tests utilisent des données synthétiques et ne mesurent aucune rentabilité.
+

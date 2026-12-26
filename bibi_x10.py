@@ -156,6 +156,22 @@ def advance(s,now,pairs,quotes,rows):
     s["history"]=s["history"][-1500:]
     return s
 
+def solana_watch():
+    # Reuse the actual X9 discovery and RugCheck risk filters, without calling trade().
+    from x9 import run as legacy
+    legacy.stats.clear()
+    rows=legacy.optional("découverte",lambda:legacy.scan({"seen":{}}),[])
+    accepted=0
+    for mint,pair in rows:
+        cause=legacy.optional("rapport",lambda:legacy.risk(mint,pair["pairAddress"]),"rapport absent")
+        if cause:
+            legacy.stats[cause]+=1
+        else:
+            accepted+=1
+    return {"mode":"observation uniquement","observed":int(legacy.stats["tokens observés"]),
+            "candidates":len(rows),"risk_passed":accepted,
+            "checks":dict(legacy.stats)}
+
 def report(s):
     fmt=lambda ms: datetime.fromtimestamp(ms/1000,ZoneInfo("Europe/Paris")).strftime("%d/%m/%Y %H:%M")
     w=s["wallet"]
@@ -175,13 +191,20 @@ def report(s):
         lines.append(f'| {sym} | {fmtpct(tail)} | {fmtpct(edge)} | {d["reason"]} |')
     if s.get("errors"):
         lines += ["","Collecte partielle : "+", ".join(s["errors"])]
+    if s.get("solana"):
+        sol=s["solana"]
+        lines += ["","## Surveillance Solana (X9 intégré, sans position)",
+                  f'{sol.get("observed",0)} tokens observés · {sol.get("candidates",0)} candidats · {sol.get("risk_passed",0)} contrôles de risque franchis.',
+                  "Aucune transaction sur ces microcapitalisations. [Historique X9 archivé](x9/DASHBOARD.md)."]
+        if sol.get("error"):
+            lines.append("Flux Solana indisponible : "+sol["error"])
     lines += ["","## Dernières opérations simulées",""]
     for t in reversed(w["trades"][-12:]):
         value=t["cost"] if t["side"]=="BUY_PAPER" else t["received"]
         lines.append(f'- {fmt(t["utc_ms"])} · {t["side"]} · {t["symbol"]} · {value:.4f} €')
     lines += ["","Échantillon expérimental, frais et glissement hypothétiques. Aucun ordre réel.",
               "Les anciennes simulations sont conservées dans archive_previous de state.json.",
-              "[État](state.json) · [Règles](README.md) · [Exécutions](../../actions/workflows/paper.yml)",""]
+              "[État](state.json) · [Règles](README.md) · [Exécutions](https://github.com/vincennes44b-bit/-bibi-trading/actions/workflows/paper.yml)",""]
     return "\n".join(lines)
 
 def run(path):
@@ -189,6 +212,10 @@ def run(path):
     from gs_quant.timeseries.statistics import std
     s=restore(path)
     advance(s,*a.collect(s,indicator_fn=quant_indicators))
+    try:
+        s["solana"]=solana_watch()
+    except Exception as exc:
+        s["solana"]={"mode":"observation uniquement","error":type(exc).__name__}
     md=report(s)
     b.write_state(path,s)
     path.with_name("DASHBOARD.md").write_text(md, encoding="utf-8")

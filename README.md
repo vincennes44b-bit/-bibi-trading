@@ -20,7 +20,11 @@ Un modèle Black-Scholes de call européen sans dividendes (valorisation, Greeks
 
     python bibi.py --option 100 100 30 0.45 0.04 --premium 5
 
-Ce n'est pas une cotation XTB ni une prédiction. La valorisation réelle peut différer. Les résultats options ne sont jamais traités comme des ordres et ils ne sont pas écrits dans le dépôt. Aucun connecteur XTB, Monid, Marquee ou Solana on-chain n'est activé. SOL/EUR peut être étudié si la paire répond aux filtres Revolut X. Les sources X8/X9 externes ne figurent pas dans ce dépôt ; les méthodes nouvelles sont mises en œuvre ici sans prétendre les avoir importées.
+Ce n'est pas une cotation XTB ni une prédiction. La valorisation réelle peut différer. Les résultats options ne sont jamais traités comme des ordres et ils ne sont pas écrits dans le dépôt. Aucun connecteur XTB, Monid ou Marquee n'est activé. SOL/EUR peut être étudié si la paire répond aux filtres Revolut X. Les modules X8 externes ne sont pas importés.
+
+## Solana : intégration de X9
+
+La découverte GeckoTerminal/DexScreener et les contrôles historiques RugCheck de `x9/run.py` sont repris comme surveillance en lecture seule. Les microcapitalisations ne sont pas négociées, même fictivement : le dernier relevé X9 indépendant indique 1,2852 € sur 9 € au départ. Le workflow X9 autonome est arrêté ; son état et son tableau de bord restent archivés dans `x9/`. X10 n'appelle jamais sa fonction de simulation `trade()`. Le résultat de surveillance apparaît dans le tableau de bord unique, non comme signal d'achat.
 
 ## Exécution
 
